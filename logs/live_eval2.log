@@ -1,0 +1,143 @@
+nohup: ignoring input
+21:59:12 STATIC static_lo (threshold 2.5 Mbps) seed=3
+21:59:58   eval static_lo s3 volumetric/5h ep0: mit=1.00 loss=0.77 rtt=49ms
+22:00:43   eval static_lo s3 volumetric/5h ep1: mit=1.00 loss=0.55 rtt=nanms
+22:01:31   eval static_lo s3 pulsing/5h ep0: mit=0.51 loss=0.77 rtt=64ms
+22:02:11   eval static_lo s3 pulsing/5h ep1: mit=0.44 loss=0.79 rtt=65ms
+22:03:00   eval static_lo s3 flash_crowd/5h ep0: mit=nan loss=0.95 rtt=75ms
+22:03:41   eval static_lo s3 flash_crowd/5h ep1: mit=nan loss=0.98 rtt=106ms
+22:04:30   eval static_lo s3 flash_attack/5h ep0: mit=1.00 loss=0.89 rtt=36ms
+22:05:15   eval static_lo s3 flash_attack/5h ep1: mit=1.00 loss=0.96 rtt=nanms
+22:06:27   eval static_lo s3 flash_attack/9h ep0: mit=0.00 loss=0.60 rtt=84ms
+22:07:28   eval static_lo s3 flash_attack/9h ep1: mit=0.00 loss=0.42 rtt=73ms
+22:08:02 STATIC static_hi (threshold 5.0 Mbps) seed=3
+22:08:42   eval static_hi s3 volumetric/5h ep0: mit=1.00 loss=0.55 rtt=11ms
+22:09:27   eval static_hi s3 volumetric/5h ep1: mit=1.00 loss=0.54 rtt=nanms
+22:10:13   eval static_hi s3 pulsing/5h ep0: mit=0.30 loss=0.36 rtt=49ms
+22:10:52   eval static_hi s3 pulsing/5h ep1: mit=0.37 loss=0.60 rtt=76ms
+22:11:38   eval static_hi s3 flash_crowd/5h ep0: mit=nan loss=0.19 rtt=114ms
+22:12:14   eval static_hi s3 flash_crowd/5h ep1: mit=nan loss=0.18 rtt=111ms
+22:13:03   eval static_hi s3 flash_attack/5h ep0: mit=1.00 loss=0.86 rtt=39ms
+22:13:48   eval static_hi s3 flash_attack/5h ep1: mit=1.00 loss=0.55 rtt=nanms
+22:14:58   eval static_hi s3 flash_attack/9h ep0: mit=0.00 loss=0.16 rtt=85ms
+22:15:58   eval static_hi s3 flash_attack/9h ep1: mit=0.00 loss=0.43 rtt=73ms
+22:16:32 STATIC static_lo (threshold 2.5 Mbps) seed=4
+22:17:17   eval static_lo s4 volumetric/5h ep0: mit=1.00 loss=0.75 rtt=56ms
+22:18:02   eval static_lo s4 volumetric/5h ep1: mit=1.00 loss=0.86 rtt=nanms
+22:18:50   eval static_lo s4 pulsing/5h ep0: mit=0.63 loss=0.77 rtt=33ms
+22:19:28   eval static_lo s4 pulsing/5h ep1: mit=0.57 loss=0.63 rtt=45ms
+22:20:17   eval static_lo s4 flash_crowd/5h ep0: mit=nan loss=0.97 rtt=112ms
+22:20:58   eval static_lo s4 flash_crowd/5h ep1: mit=nan loss=0.97 rtt=65ms
+22:21:47   eval static_lo s4 flash_attack/5h ep0: mit=1.00 loss=0.95 rtt=59ms
+22:22:32   eval static_lo s4 flash_attack/5h ep1: mit=1.00 loss=0.95 rtt=nanms
+22:23:45   eval static_lo s4 flash_attack/9h ep0: mit=0.00 loss=0.73 rtt=56ms
+22:24:46   eval static_lo s4 flash_attack/9h ep1: mit=0.00 loss=0.38 rtt=74ms
+22:25:20 STATIC static_hi (threshold 5.0 Mbps) seed=4
+22:26:00   eval static_hi s4 volumetric/5h ep0: mit=0.00 loss=0.49 rtt=64ms
+22:26:41   eval static_hi s4 volumetric/5h ep1: mit=1.00 loss=0.32 rtt=61ms
+22:27:26   eval static_hi s4 pulsing/5h ep0: mit=0.01 loss=0.07 rtt=33ms
+22:28:06   eval static_hi s4 pulsing/5h ep1: mit=0.41 loss=0.56 rtt=56ms
+22:28:51   eval static_hi s4 flash_crowd/5h ep0: mit=nan loss=0.23 rtt=116ms
+22:29:27   eval static_hi s4 flash_crowd/5h ep1: mit=nan loss=0.19 rtt=117ms
+22:30:11   eval static_hi s4 flash_attack/5h ep0: mit=0.00 loss=0.74 rtt=66ms
+22:30:52   eval static_hi s4 flash_attack/5h ep1: mit=1.00 loss=0.75 rtt=31ms
+22:32:01   eval static_hi s4 flash_attack/9h ep0: mit=0.00 loss=0.27 rtt=94ms
+22:33:02   eval static_hi s4 flash_attack/9h ep1: mit=0.00 loss=0.39 rtt=73ms
+22:33:36 DONE static extra seeds
+22:33:40 LIVE EVAL of sim-trained dqn seed=3 mask=none
+22:34:22   eval sim_dqn s3 volumetric/5h ep0: mit=1.00 loss=0.06 rtt=14ms
+22:35:07   eval sim_dqn s3 volumetric/5h ep1: mit=1.00 loss=1.00 rtt=nanms
+22:35:51   eval sim_dqn s3 pulsing/5h ep0: mit=0.86 loss=0.07 rtt=22ms
+22:36:26   eval sim_dqn s3 pulsing/5h ep1: mit=1.00 loss=0.08 rtt=27ms
+22:37:11   eval sim_dqn s3 flash_crowd/5h ep0: mit=nan loss=0.19 rtt=116ms
+22:37:47   eval sim_dqn s3 flash_crowd/5h ep1: mit=nan loss=0.24 rtt=116ms
+22:38:31   eval sim_dqn s3 flash_attack/5h ep0: mit=1.00 loss=0.07 rtt=6ms
+22:39:16   eval sim_dqn s3 flash_attack/5h ep1: mit=1.00 loss=0.85 rtt=nanms
+22:40:26   eval sim_dqn s3 flash_attack/9h ep0: mit=1.00 loss=0.03 rtt=76ms
+22:41:26   eval sim_dqn s3 flash_attack/9h ep1: mit=1.00 loss=0.52 rtt=41ms
+22:41:30 elapsed 0.13 h; cooling down 30s
+22:42:00 LIVE EVAL of sim-trained ppo_binary seed=3 mask=none
+22:42:50   eval sim_ppo_binary s3 volumetric/5h ep0: mit=1.00 loss=0.55 rtt=nanms
+22:43:35   eval sim_ppo_binary s3 volumetric/5h ep1: mit=0.78 loss=1.00 rtt=nanms
+22:44:19   eval sim_ppo_binary s3 pulsing/5h ep0: mit=0.82 loss=0.07 rtt=25ms
+22:44:54   eval sim_ppo_binary s3 pulsing/5h ep1: mit=0.84 loss=0.09 rtt=28ms
+22:45:39   eval sim_ppo_binary s3 flash_crowd/5h ep0: mit=nan loss=0.18 rtt=114ms
+22:46:15   eval sim_ppo_binary s3 flash_crowd/5h ep1: mit=nan loss=0.18 rtt=112ms
+22:47:00   eval sim_ppo_binary s3 flash_attack/5h ep0: mit=1.00 loss=0.06 rtt=92ms
+22:47:45   eval sim_ppo_binary s3 flash_attack/5h ep1: mit=0.77 loss=1.00 rtt=nanms
+22:48:55   eval sim_ppo_binary s3 flash_attack/9h ep0: mit=1.00 loss=0.05 rtt=73ms
+22:49:56   eval sim_ppo_binary s3 flash_attack/9h ep1: mit=1.00 loss=0.47 rtt=51ms
+22:49:59 elapsed 0.27 h; cooling down 30s
+22:50:29 LIVE EVAL of sim-trained ppo_grad seed=3 mask=none
+22:51:09   eval sim_ppo_grad s3 volumetric/5h ep0: mit=1.00 loss=0.06 rtt=32ms
+22:51:55   eval sim_ppo_grad s3 volumetric/5h ep1: mit=0.77 loss=0.52 rtt=nanms
+22:52:38   eval sim_ppo_grad s3 pulsing/5h ep0: mit=0.83 loss=0.06 rtt=25ms
+22:53:15   eval sim_ppo_grad s3 pulsing/5h ep1: mit=0.72 loss=0.10 rtt=41ms
+22:53:59   eval sim_ppo_grad s3 flash_crowd/5h ep0: mit=nan loss=0.17 rtt=118ms
+22:54:36   eval sim_ppo_grad s3 flash_crowd/5h ep1: mit=nan loss=0.24 rtt=114ms
+22:55:20   eval sim_ppo_grad s3 flash_attack/5h ep0: mit=1.00 loss=0.04 rtt=95ms
+22:56:05   eval sim_ppo_grad s3 flash_attack/5h ep1: mit=0.78 loss=1.00 rtt=nanms
+22:57:15   eval sim_ppo_grad s3 flash_attack/9h ep0: mit=1.00 loss=0.05 rtt=86ms
+22:58:16   eval sim_ppo_grad s3 flash_attack/9h ep1: mit=1.00 loss=0.49 rtt=68ms
+22:58:19 elapsed 0.41 h; cooling down 30s
+22:58:49 LIVE EVAL of sim-trained cppo seed=3 mask=none
+22:59:39   eval sim_cppo s3 volumetric/5h ep0: mit=0.00 loss=1.00 rtt=nanms
+23:00:23   eval sim_cppo s3 volumetric/5h ep1: mit=0.00 loss=0.50 rtt=111ms
+23:01:07   eval sim_cppo s3 pulsing/5h ep0: mit=0.82 loss=0.07 rtt=25ms
+23:01:43   eval sim_cppo s3 pulsing/5h ep1: mit=0.55 loss=0.09 rtt=31ms
+23:02:28   eval sim_cppo s3 flash_crowd/5h ep0: mit=nan loss=0.18 rtt=112ms
+23:03:04   eval sim_cppo s3 flash_crowd/5h ep1: mit=nan loss=0.22 rtt=114ms
+23:03:57   eval sim_cppo s3 flash_attack/5h ep0: mit=0.00 loss=1.00 rtt=nanms
+23:04:41   eval sim_cppo s3 flash_attack/5h ep1: mit=0.00 loss=0.50 rtt=212ms
+23:05:51   eval sim_cppo s3 flash_attack/9h ep0: mit=1.00 loss=0.04 rtt=76ms
+23:06:51   eval sim_cppo s3 flash_attack/9h ep1: mit=1.00 loss=0.50 rtt=47ms
+23:06:55 elapsed 0.55 h; cooling down 30s
+23:07:25 LIVE EVAL of sim-trained dqn seed=4 mask=none
+23:08:05   eval sim_dqn s4 volumetric/5h ep0: mit=1.00 loss=0.14 rtt=32ms
+23:08:50   eval sim_dqn s4 volumetric/5h ep1: mit=0.96 loss=0.63 rtt=nanms
+23:09:35   eval sim_dqn s4 pulsing/5h ep0: mit=0.87 loss=0.10 rtt=36ms
+23:10:10   eval sim_dqn s4 pulsing/5h ep1: mit=1.00 loss=0.07 rtt=30ms
+23:10:55   eval sim_dqn s4 flash_crowd/5h ep0: mit=nan loss=0.20 rtt=115ms
+23:11:32   eval sim_dqn s4 flash_crowd/5h ep1: mit=nan loss=0.19 rtt=111ms
+23:12:16   eval sim_dqn s4 flash_attack/5h ep0: mit=1.00 loss=0.06 rtt=98ms
+23:13:01   eval sim_dqn s4 flash_attack/5h ep1: mit=0.96 loss=0.51 rtt=nanms
+23:14:11   eval sim_dqn s4 flash_attack/9h ep0: mit=1.00 loss=0.06 rtt=74ms
+23:15:24   eval sim_dqn s4 flash_attack/9h ep1: mit=1.00 loss=0.62 rtt=nanms
+23:15:28 elapsed 0.70 h; cooling down 30s
+23:15:58 LIVE EVAL of sim-trained ppo_binary seed=4 mask=none
+23:16:38   eval sim_ppo_binary s4 volumetric/5h ep0: mit=1.00 loss=0.16 rtt=30ms
+23:17:23   eval sim_ppo_binary s4 volumetric/5h ep1: mit=1.00 loss=0.55 rtt=nanms
+23:18:07   eval sim_ppo_binary s4 pulsing/5h ep0: mit=1.00 loss=0.13 rtt=32ms
+23:18:42   eval sim_ppo_binary s4 pulsing/5h ep1: mit=0.80 loss=0.49 rtt=19ms
+23:19:28   eval sim_ppo_binary s4 flash_crowd/5h ep0: mit=nan loss=0.19 rtt=115ms
+23:20:04   eval sim_ppo_binary s4 flash_crowd/5h ep1: mit=nan loss=0.22 rtt=115ms
+23:20:48   eval sim_ppo_binary s4 flash_attack/5h ep0: mit=1.00 loss=0.06 rtt=88ms
+23:21:34   eval sim_ppo_binary s4 flash_attack/5h ep1: mit=1.00 loss=0.54 rtt=nanms
+23:22:43   eval sim_ppo_binary s4 flash_attack/9h ep0: mit=1.00 loss=0.04 rtt=86ms
+23:23:53   eval sim_ppo_binary s4 flash_attack/9h ep1: mit=1.00 loss=0.56 rtt=nanms
+23:23:57 elapsed 0.84 h; cooling down 30s
+23:24:27 LIVE EVAL of sim-trained ppo_grad seed=4 mask=none
+23:25:07   eval sim_ppo_grad s4 volumetric/5h ep0: mit=1.00 loss=0.16 rtt=29ms
+23:25:52   eval sim_ppo_grad s4 volumetric/5h ep1: mit=0.00 loss=1.00 rtt=nanms
+23:26:36   eval sim_ppo_grad s4 pulsing/5h ep0: mit=1.00 loss=0.14 rtt=29ms
+23:27:12   eval sim_ppo_grad s4 pulsing/5h ep1: mit=0.80 loss=0.07 rtt=38ms
+23:27:56   eval sim_ppo_grad s4 flash_crowd/5h ep0: mit=nan loss=0.19 rtt=115ms
+23:28:34   eval sim_ppo_grad s4 flash_crowd/5h ep1: mit=nan loss=0.17 rtt=114ms
+23:29:18   eval sim_ppo_grad s4 flash_attack/5h ep0: mit=1.00 loss=0.06 rtt=96ms
+23:30:03   eval sim_ppo_grad s4 flash_attack/5h ep1: mit=0.00 loss=1.00 rtt=nanms
+23:31:12   eval sim_ppo_grad s4 flash_attack/9h ep0: mit=1.00 loss=0.05 rtt=76ms
+23:32:22   eval sim_ppo_grad s4 flash_attack/9h ep1: mit=1.00 loss=0.28 rtt=nanms
+23:32:26 elapsed 0.98 h; cooling down 30s
+23:32:56 LIVE EVAL of sim-trained cppo seed=4 mask=none
+23:33:36   eval sim_cppo s4 volumetric/5h ep0: mit=1.00 loss=0.09 rtt=17ms
+23:34:21   eval sim_cppo s4 volumetric/5h ep1: mit=1.00 loss=0.50 rtt=nanms
+23:35:05   eval sim_cppo s4 pulsing/5h ep0: mit=1.00 loss=0.08 rtt=17ms
+23:35:40   eval sim_cppo s4 pulsing/5h ep1: mit=0.93 loss=0.06 rtt=19ms
+23:36:24   eval sim_cppo s4 flash_crowd/5h ep0: mit=nan loss=0.21 rtt=114ms
+23:37:02   eval sim_cppo s4 flash_crowd/5h ep1: mit=nan loss=0.17 rtt=116ms
+23:37:45   eval sim_cppo s4 flash_attack/5h ep0: mit=1.00 loss=0.04 rtt=7ms
+23:38:31   eval sim_cppo s4 flash_attack/5h ep1: mit=1.00 loss=0.51 rtt=nanms
+23:39:40   eval sim_cppo s4 flash_attack/9h ep0: mit=1.00 loss=0.04 rtt=84ms
+23:40:50   eval sim_cppo s4 flash_attack/9h ep1: mit=1.00 loss=0.50 rtt=nanms
+23:40:53 elapsed 1.12 h; cooling down 30s
+23:41:23 DONE (re-run the same command to retry anything that failed)

@@ -1,0 +1,10 @@
+# Lower bounds. The paper's runs used: Python 3.13.5, PyTorch (CPU) 2.15.0, Stable-Baselines3 2.9.2,
+# Gymnasium 1.4.0, NumPy 2.2.4, pandas 3.1.2, Matplotlib 3.11.2, OS-Ken 5.0.0.
+# Mininet, Open vSwitch, iperf3 and hping3 come from the system package manager (see README).
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+gymnasium>=1.0
+torch>=2.5          # CPU build is enough: pip install torch --index-url https://download.pytorch.org/whl/cpu
+stable-baselines3>=2.4
+os-ken>=3.0

@@ -1,0 +1,43 @@
+seeds per method (live): {'LT_cppo': 3, 'LT_dqn': 3, 'LT_ppo_binary': 3, 'LT_ppo_grad': 3, 'STR_cppo': 5, 'STR_dqn': 5, 'STR_ppo_binary': 5, 'STR_ppo_grad': 5, 'ST_cppo': 5, 'ST_dqn': 5, 'ST_ppo_binary': 5, 'ST_ppo_grad': 5, 'static_hi': 5, 'static_lo': 5}
+files written to paper_out/: ['fig1_live_benign_loss.png', 'fig2_live_mitigation.png', 'fig3_sim_vs_live.png', 'fig4_telemetry_ablation.png', 'table1_live_full_telemetry.csv', 'table1_live_full_telemetry.md', 'table2_live_rate_only.csv', 'table2_live_rate_only.md', 'table3_paired_differences.csv', 'table3_paired_differences.md', 'table4_sim_vs_live.csv', 'table4_sim_vs_live.md']
+
+--- paired benign-loss differences (negative = first method better), CI excludes 0?
+                                        contrast             condition           d_ben_loss ben_loss_CI_excludes_0
+       P1 sim-trained dqn (full) - static 5 Mbps            Volumetric  0.047 ± 0.153 (n=5)                     no
+       P1 sim-trained dqn (full) - static 5 Mbps               Pulsing -0.139 ± 0.218 (n=5)                     no
+       P1 sim-trained dqn (full) - static 5 Mbps           Flash crowd  0.012 ± 0.018 (n=5)                     no
+       P1 sim-trained dqn (full) - static 5 Mbps          Flash+attack -0.257 ± 0.149 (n=5)                    YES
+       P1 sim-trained dqn (full) - static 5 Mbps Flash+attack, 9 hosts  0.071 ± 0.247 (n=5)                     no
+P1 sim-trained ppo_binary (full) - static 5 Mbps            Volumetric  0.092 ± 0.176 (n=5)                     no
+P1 sim-trained ppo_binary (full) - static 5 Mbps               Pulsing -0.014 ± 0.303 (n=5)                     no
+P1 sim-trained ppo_binary (full) - static 5 Mbps           Flash crowd  0.001 ± 0.012 (n=5)                     no
+P1 sim-trained ppo_binary (full) - static 5 Mbps          Flash+attack -0.281 ± 0.146 (n=5)                    YES
+P1 sim-trained ppo_binary (full) - static 5 Mbps Flash+attack, 9 hosts  0.020 ± 0.220 (n=5)                     no
+  P1 sim-trained ppo_grad (full) - static 5 Mbps            Volumetric -0.015 ± 0.281 (n=5)                     no
+  P1 sim-trained ppo_grad (full) - static 5 Mbps               Pulsing -0.136 ± 0.214 (n=5)                     no
+  P1 sim-trained ppo_grad (full) - static 5 Mbps           Flash crowd  0.001 ± 0.021 (n=5)                     no
+  P1 sim-trained ppo_grad (full) - static 5 Mbps          Flash+attack -0.209 ± 0.028 (n=5)                    YES
+  P1 sim-trained ppo_grad (full) - static 5 Mbps Flash+attack, 9 hosts  0.054 ± 0.328 (n=5)                     no
+      P1 sim-trained cppo (full) - static 5 Mbps            Volumetric  0.026 ± 0.254 (n=5)                     no
+      P1 sim-trained cppo (full) - static 5 Mbps               Pulsing -0.152 ± 0.209 (n=5)                     no
+      P1 sim-trained cppo (full) - static 5 Mbps           Flash crowd  0.036 ± 0.095 (n=5)                     no
+      P1 sim-trained cppo (full) - static 5 Mbps          Flash+attack -0.255 ± 0.252 (n=5)                    YES
+      P1 sim-trained cppo (full) - static 5 Mbps Flash+attack, 9 hosts  0.052 ± 0.317 (n=5)                     no
+                P2 graduated - binary PPO (full)            Volumetric -0.107 ± 0.328 (n=5)                     no
+                P2 graduated - binary PPO (full)               Pulsing -0.122 ± 0.202 (n=5)                     no
+                P2 graduated - binary PPO (full)           Flash crowd  0.001 ± 0.023 (n=5)                     no
+                P2 graduated - binary PPO (full)          Flash+attack  0.072 ± 0.138 (n=5)                     no
+                P2 graduated - binary PPO (full) Flash+attack, 9 hosts  0.034 ± 0.175 (n=5)                     no
+           P3 C-PPO - graduated PPO fixed (full)            Volumetric  0.041 ± 0.332 (n=5)                     no
+           P3 C-PPO - graduated PPO fixed (full)               Pulsing -0.017 ± 0.038 (n=5)                     no
+           P3 C-PPO - graduated PPO fixed (full)           Flash crowd  0.035 ± 0.093 (n=5)                     no
+           P3 C-PPO - graduated PPO fixed (full)          Flash+attack -0.046 ± 0.238 (n=5)                     no
+           P3 C-PPO - graduated PPO fixed (full) Flash+attack, 9 hosts -0.002 ± 0.084 (n=5)                     no
+
+--- simulator fidelity: mean |live - sim| benign loss, by condition
+condition
+Flash crowd              0.042
+Flash+attack             0.078
+Flash+attack, 9 hosts    0.166
+Pulsing                  0.049
+Volumetric               0.143

@@ -1,0 +1,21 @@
+16:53:52 done dqn seed=0 in 52s
+16:55:09 done ppo_binary seed=0 in 77s
+16:56:26 done ppo_grad seed=0 in 77s
+16:57:43 done cppo seed=0 in 78s
+16:58:32 done dqn seed=1 in 48s
+16:59:48 done ppo_binary seed=1 in 76s
+17:01:07 done ppo_grad seed=1 in 79s
+17:02:25 done cppo seed=1 in 77s
+17:03:12 done dqn seed=2 in 46s
+17:04:28 done ppo_binary seed=2 in 76s
+17:05:46 done ppo_grad seed=2 in 78s
+17:07:03 done cppo seed=2 in 78s
+17:07:51 done dqn seed=3 in 48s
+17:09:09 done ppo_binary seed=3 in 78s
+17:10:26 done ppo_grad seed=3 in 77s
+17:11:43 done cppo seed=3 in 77s
+17:12:30 done dqn seed=4 in 46s
+17:13:47 done ppo_binary seed=4 in 77s
+17:15:05 done ppo_grad seed=4 in 78s
+17:16:21 done cppo seed=4 in 76s
+ALL DONE -> sim_results_rateonly/sim_eval.csv
