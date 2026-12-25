@@ -45,3 +45,9 @@ Interval convention: mean ± half-width of the 95% t-interval over seeds (t = 2.
 - `final_run/episodes.csv` & `final_run/trace.csv`: Per-episode metrics (including iperf3 receiver-side goodput) and per-decision action traces.
 - `final_out/tableA_means.csv` & `final_out/tableB_paired.csv`: Aggregated means and paired differences corresponding to Tables 9 and 10 in the manuscript.
 - `final_out/tableC_frame_size_effect.csv` & `final_out/tableD_time_to_quarantine.csv`: Frame-size sensitivity and time-to-first-quarantine statistics reported in Section 5.6.
+
+## Confirmatory Run Outputs (`final_run/` and `final_out/`)
+- `final_cfg.json` & `clf.npz`: Confirmatory episode configurations (seeds 100–109) and pre-trained supervised detector weights.
+- `final_run/episodes.csv` & `final_run/trace.csv`: Per-episode metrics (including iperf3 receiver-side goodput) and per-decision action traces.
+- `final_out/tableA_means.csv` & `final_out/tableB_paired.csv`: Aggregated means and paired differences corresponding to Tables 9 and 10 in the manuscript.
+- `final_out/tableC_frame_size_effect.csv` & `final_out/tableD_time_to_quarantine.csv`: Frame-size sensitivity and time-to-first-quarantine statistics reported in Section 5.6.
