@@ -1,0 +1,27 @@
+setting,method,attacker_instances,quarantined_%,median_s_to_quarantine
+orig,Supervised role detector,40,100.0,1.5
+orig,C-PPO (original-trained),40,97.5,1.8
+orig,DQN (original-trained),40,100.0,1.8
+orig,PPO binary (original-trained),40,97.5,1.8
+orig,PPO graduated (original-trained),40,97.5,1.8
+orig,DQN (rate-only),40,90.0,1.8
+orig,PPO graduated (rate-only),40,50.0,2.6
+orig,Frame-size+rate rule,40,100.0,1.5
+orig,Threshold 5 Mbps,40,52.5,1.8
+orig,Threshold 6 Mbps (lowest benign loss),40,45.0,1.8
+orig,Threshold 3 Mbps (mitigation>=0.8),40,77.5,1.2
+rm1464,Supervised role detector,40,40.0,1.8
+rm1464,C-PPO (mixed-trained),40,50.0,3.0
+rm1464,DQN (mixed-trained),40,60.0,1.8
+rm1464,PPO binary (mixed-trained),40,40.0,1.8
+rm1464,PPO graduated (mixed-trained),40,47.5,1.8
+rm1464,C-PPO (original-trained),40,42.5,4.5
+rm1464,DQN (original-trained),40,12.5,2.6
+rm1464,PPO binary (original-trained),40,12.5,1.2
+rm1464,PPO graduated (original-trained),40,5.0,4.4
+rm1464,DQN (rate-only),40,85.0,1.8
+rm1464,PPO graduated (rate-only),40,50.0,2.6
+rm1464,Frame-size+rate rule,40,0.0,
+rm1464,Threshold 5 Mbps,40,52.5,1.8
+rm1464,Threshold 6 Mbps (lowest benign loss),40,42.5,1.8
+rm1464,Threshold 3 Mbps (mitigation>=0.8),40,77.5,1.2

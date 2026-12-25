@@ -122,3 +122,9 @@ sudo env ATK_SIZE_MODE=fixed1464 nice -n 10 ./venv/bin/python live_eval.py --src
 ## License
 
 Code and data are released under the MIT License (see `LICENSE`).
+
+## Confirmatory Run (10 Fresh Seeds, Rate-Matched)
+To reproduce the 10-seed confirmatory evaluation in Section 5.6 (Tables 9–10 and Fig. 6):
+1. Prepare configurations and reference detectors: `python3 final_prep.py`
+2. Run live confirmatory evaluation: `sudo python3 final_run.py`
+3. Generate summary tables: `python3 final_analyze.py`

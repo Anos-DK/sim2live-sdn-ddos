@@ -1,0 +1,15 @@
+method,ben_loss: rm1464 - orig,mitigation: rm1464 - orig
+Supervised role detector,"+0.020 ± 0.121  [boot -0.076, +0.121]  (n=10)","-0.606 ± 0.190  [boot -0.766, -0.447]  (n=10)"
+C-PPO (original-trained),"+0.086 ± 0.165  [boot -0.050, +0.220]  (n=10)","-0.609 ± 0.162  [boot -0.741, -0.478]  (n=10)"
+DQN (original-trained),"+0.135 ± 0.207  [boot -0.036, +0.308]  (n=10)","-0.688 ± 0.130  [boot -0.793, -0.582]  (n=10)"
+PPO binary (original-trained),"+0.171 ± 0.174  [boot +0.028, +0.315]  (n=10)","-0.870 ± 0.122  [boot -0.962, -0.763]  (n=10)"
+PPO graduated (original-trained),"+0.214 ± 0.240  [boot +0.016, +0.410]  (n=10)","-0.882 ± 0.114  [boot -0.967, -0.779]  (n=10)"
+DQN (rate-only),"-0.026 ± 0.092  [boot -0.104, +0.046]  (n=10)","-0.058 ± 0.170  [boot -0.194, +0.069]  (n=10)"
+PPO graduated (rate-only),"-0.007 ± 0.032  [boot -0.036, +0.018]  (n=10)","-0.000 ± 0.001  [boot -0.001, +0.001]  (n=10)"
+Frame-size+rate rule,"+0.320 ± 0.225  [boot +0.135, +0.501]  (n=10)","-0.999 ± 0.001  [boot -0.999, -0.998]  (n=10)"
+Threshold 5 Mbps,"-0.003 ± 0.043  [boot -0.042, +0.028]  (n=10)","+0.000 ± 0.001  [boot -0.001, +0.001]  (n=10)"
+Threshold 6 Mbps (lowest benign loss),"+0.076 ± 0.175  [boot -0.069, +0.217]  (n=10)","-0.040 ± 0.091  [boot -0.121, +0.001]  (n=10)"
+Threshold 3 Mbps (mitigation>=0.8),"+0.005 ± 0.018  [boot -0.010, +0.020]  (n=10)","-0.000 ± 0.001  [boot -0.001, +0.000]  (n=10)"
+POOLED original-trained,"+0.151 ± 0.184  [boot +0.002, +0.301]  (n=10)","-0.763 ± 0.080  [boot -0.828, -0.698]  (n=10)"
+DIFF-IN-DIFF ben_loss: (learners - thr5)[rm1464] - (learners - thr5)[orig],"+0.154 ± 0.175  [boot +0.009, +0.298]  (n=10)",
+DIFF-IN-DIFF mitigation: (learners - thr5)[rm1464] - (learners - thr5)[orig],,"-0.763 ± 0.079  [boot -0.828, -0.700]  (n=10)"

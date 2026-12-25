@@ -1,0 +1,12 @@
+{
+  "title": "Sim2Live: code and data for reinforcement learning versus fixed thresholds for DDoS mitigation in software-defined networks (live testbed and simulator)",
+  "upload_type": "software",
+  "description": "<p>Code, calibrated simulator, trained policies and raw results for a study of when learned policies beat fixed thresholds for per-host DDoS mitigation in an emulated software-defined network, and whether they exploit a packet-size shortcut.</p><p>An agent chooses one of four actions for each host (allow, cap at 4 Mbps, cap at 1 Mbps, quarantine). DQN, binary PPO, graduated PPO and a Lagrangian-constrained PPO are compared with fixed-threshold baselines on a Mininet / Open vSwitch testbed with an OS-Ken controller. Policies are trained in a fluid-model simulator calibrated to the testbed and evaluated frozen on the live testbed. The release contains the live environment and controller, the simulator, training and evaluation scripts, trained models, raw results of all live and simulated runs, the confirmatory live run (ten fresh seeds, rate-matched frame-size stress test, receiver-side goodput, supervised and frame-size reference policies) and scripts that rebuild the tables of the paper.</p>",
+  "creators": [
+    {"name": "Al Fishani, Muzaddid", "affiliation": "Department of Electronics and Communication Engineering, Hajee Mohammad Danesh Science and Technology University, Dinajpur, Bangladesh"},
+    {"name": "Talha, Tahsin Tasnim", "affiliation": "Department of Electronics and Communication Engineering, Hajee Mohammad Danesh Science and Technology University, Dinajpur, Bangladesh"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["software-defined networking", "DDoS mitigation", "reinforcement learning", "sim-to-real transfer", "shortcut learning", "Mininet"]
+}

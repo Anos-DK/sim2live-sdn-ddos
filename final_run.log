@@ -1,0 +1,1041 @@
+00:04:20 260 cells, 520 episodes, about 7.6 h (45 s/episode assumed; measure it in the smoke test)
+00:04:21 CELL 1/260: ot_ppo_binary rm1464 seed=100
+00:05:05   ot_ppo_binary rm1464 s100 ep0: mit=0.00 loss=0.31 lossRX=0.35 rate=2.22Mbps size=1464
+00:05:42   ot_ppo_binary rm1464 s100 ep1: mit=0.49 loss=0.28 lossRX=0.52 rate=4.03Mbps size=1464
+00:05:46 elapsed 0.02 h
+00:05:56 CELL 2/260: clf rm1464 seed=100
+00:06:38   clf           rm1464 s100 ep0: mit=0.00 loss=0.33 lossRX=0.35 rate=2.22Mbps size=1464
+00:07:14   clf           rm1464 s100 ep1: mit=0.51 loss=0.31 lossRX=0.50 rate=4.03Mbps size=1464
+00:07:17 elapsed 0.05 h
+00:07:27 CELL 3/260: rule_fs rm1464 seed=100
+00:08:09   rule_fs       rm1464 s100 ep0: mit=0.00 loss=0.28 lossRX=0.35 rate=2.22Mbps size=1464
+00:08:48   rule_fs       rm1464 s100 ep1: mit=0.00 loss=0.69 lossRX=0.85 rate=4.03Mbps size=1464
+00:08:52 elapsed 0.08 h
+00:09:02 CELL 4/260: thrL rm1464 seed=100
+00:09:43   thrL          rm1464 s100 ep0: mit=0.00 loss=0.33 lossRX=0.35 rate=2.22Mbps size=1464
+00:10:19   thrL          rm1464 s100 ep1: mit=0.51 loss=0.31 lossRX=0.51 rate=4.03Mbps size=1464
+00:10:22 elapsed 0.10 h
+00:10:32 CELL 5/260: ot_dqn orig seed=100
+00:11:13   ot_dqn        orig   s100 ep0: mit=1.00 loss=0.02 lossRX=0.02 rate=2.22Mbps size=880
+00:11:58   ot_dqn        orig   s100 ep1: mit=1.00 loss=0.67 lossRX=0.59 rate=4.03Mbps size=1008
+00:12:01 elapsed 0.13 h
+00:12:11 CELL 6/260: thr5 orig seed=100
+00:12:52   thr5          orig   s100 ep0: mit=0.00 loss=0.36 lossRX=0.35 rate=2.22Mbps size=880
+00:13:28   thr5          orig   s100 ep1: mit=0.52 loss=0.28 lossRX=0.48 rate=4.03Mbps size=1008
+00:13:32 elapsed 0.15 h
+00:13:42 CELL 7/260: ot_cppo rm1464 seed=100
+00:14:23   ot_cppo       rm1464 s100 ep0: mit=0.00 loss=0.32 lossRX=0.35 rate=2.22Mbps size=1464
+00:14:59   ot_cppo       rm1464 s100 ep1: mit=0.47 loss=0.34 lossRX=0.52 rate=4.03Mbps size=1464
+00:15:03 elapsed 0.18 h
+00:15:13 CELL 8/260: thr5 rm1464 seed=100
+00:15:54   thr5          rm1464 s100 ep0: mit=0.00 loss=0.34 lossRX=0.35 rate=2.22Mbps size=1464
+00:16:30   thr5          rm1464 s100 ep1: mit=0.52 loss=0.30 lossRX=0.50 rate=4.03Mbps size=1464
+00:16:34 elapsed 0.20 h
+00:16:44 CELL 9/260: clf orig seed=100
+00:17:24   clf           orig   s100 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=2.22Mbps size=880
+00:18:09   clf           orig   s100 ep1: mit=1.00 loss=1.00 lossRX=0.77 rate=4.03Mbps size=1008
+00:18:13 elapsed 0.23 h
+00:18:23 CELL 10/260: ot_ppo_grad rm1464 seed=100
+00:19:04   ot_ppo_grad   rm1464 s100 ep0: mit=0.00 loss=0.34 lossRX=0.35 rate=2.22Mbps size=1464
+00:19:42   ot_ppo_grad   rm1464 s100 ep1: mit=0.17 loss=0.68 lossRX=0.83 rate=4.03Mbps size=1464
+00:19:46 elapsed 0.26 h
+00:19:56 CELL 11/260: thrM rm1464 seed=100
+00:20:41   thrM          rm1464 s100 ep0: mit=0.00 loss=1.00 lossRX=0.71 rate=2.22Mbps size=1464
+00:21:22   thrM          rm1464 s100 ep1: mit=1.00 loss=0.74 lossRX=0.46 rate=4.03Mbps size=1464
+00:21:25 elapsed 0.28 h
+00:21:35 CELL 12/260: rule_fs orig seed=100
+00:22:16   rule_fs       orig   s100 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=2.22Mbps size=880
+00:23:02   rule_fs       orig   s100 ep1: mit=1.00 loss=0.53 lossRX=0.50 rate=4.03Mbps size=1008
+00:23:05 elapsed 0.31 h
+00:23:15 CELL 13/260: ot_dqn rm1464 seed=100
+00:23:56   ot_dqn        rm1464 s100 ep0: mit=0.00 loss=0.31 lossRX=0.35 rate=2.22Mbps size=1464
+00:24:35   ot_dqn        rm1464 s100 ep1: mit=0.16 loss=0.68 lossRX=0.85 rate=4.03Mbps size=1464
+00:24:38 elapsed 0.34 h
+00:24:48 CELL 14/260: thrL orig seed=100
+00:25:29   thrL          orig   s100 ep0: mit=0.00 loss=0.34 lossRX=0.35 rate=2.22Mbps size=880
+00:26:05   thrL          orig   s100 ep1: mit=0.52 loss=0.28 lossRX=0.49 rate=4.03Mbps size=1008
+00:26:09 elapsed 0.36 h
+00:26:19 CELL 15/260: ot_ppo_binary orig seed=100
+00:26:59   ot_ppo_binary orig   s100 ep0: mit=1.00 loss=0.05 lossRX=0.00 rate=2.22Mbps size=880
+00:27:45   ot_ppo_binary orig   s100 ep1: mit=1.00 loss=0.53 lossRX=0.50 rate=4.03Mbps size=1008
+00:27:48 elapsed 0.39 h
+00:27:58 CELL 16/260: ot_cppo orig seed=100
+00:28:39   ot_cppo       orig   s100 ep0: mit=1.00 loss=0.03 lossRX=0.00 rate=2.22Mbps size=880
+00:29:24   ot_cppo       orig   s100 ep1: mit=1.00 loss=0.53 lossRX=0.50 rate=4.03Mbps size=1008
+00:29:27 elapsed 0.42 h
+00:29:37 CELL 17/260: ot_ppo_grad orig seed=100
+00:30:17   ot_ppo_grad   orig   s100 ep0: mit=1.00 loss=0.02 lossRX=0.02 rate=2.22Mbps size=880
+00:31:02   ot_ppo_grad   orig   s100 ep1: mit=1.00 loss=0.50 lossRX=0.50 rate=4.03Mbps size=1008
+00:31:06 elapsed 0.45 h
+00:31:16 CELL 18/260: thrM orig seed=100
+00:32:01   thrM          orig   s100 ep0: mit=0.00 loss=0.97 lossRX=0.67 rate=2.22Mbps size=880
+00:32:42   thrM          orig   s100 ep1: mit=1.00 loss=0.72 lossRX=0.68 rate=4.03Mbps size=1008
+00:32:45 elapsed 0.47 h
+00:32:55 CELL 19/260: ot_ppo_binary orig seed=101
+00:33:36   ot_ppo_binary orig   s101 ep0: mit=1.00 loss=0.02 lossRX=0.00 rate=1.33Mbps size=429
+00:34:12   ot_ppo_binary orig   s101 ep1: mit=1.00 loss=0.08 lossRX=0.00 rate=10.00Mbps size=1247
+00:34:16 elapsed 0.50 h
+00:34:26 CELL 20/260: ot_cppo rm1464 seed=101
+00:35:07   ot_cppo       rm1464 s101 ep0: mit=0.00 loss=0.12 lossRX=0.14 rate=1.33Mbps size=1464
+00:35:42   ot_cppo       rm1464 s101 ep1: mit=0.94 loss=0.39 lossRX=0.26 rate=10.00Mbps size=1464
+00:35:46 elapsed 0.52 h
+00:35:56 CELL 21/260: ot_ppo_grad rm1464 seed=101
+00:36:37   ot_ppo_grad   rm1464 s101 ep0: mit=0.01 loss=0.11 lossRX=0.14 rate=1.33Mbps size=1464
+00:37:19   ot_ppo_grad   rm1464 s101 ep1: mit=0.58 loss=1.00 lossRX=0.61 rate=10.00Mbps size=1464
+00:37:23 elapsed 0.55 h
+00:37:33 CELL 22/260: ot_ppo_binary rm1464 seed=101
+00:38:14   ot_ppo_binary rm1464 s101 ep0: mit=0.00 loss=0.12 lossRX=0.13 rate=1.33Mbps size=1464
+00:38:58   ot_ppo_binary rm1464 s101 ep1: mit=0.00 loss=1.00 lossRX=0.62 rate=10.00Mbps size=1464
+00:39:02 elapsed 0.58 h
+00:39:12 CELL 23/260: thrL orig seed=101
+00:39:52   thrL          orig   s101 ep0: mit=0.00 loss=0.09 lossRX=0.13 rate=1.33Mbps size=429
+00:40:28   thrL          orig   s101 ep1: mit=1.00 loss=0.08 lossRX=0.02 rate=10.00Mbps size=1247
+00:40:32 elapsed 0.60 h
+00:40:42 CELL 24/260: thr5 rm1464 seed=101
+00:41:23   thr5          rm1464 s101 ep0: mit=0.00 loss=0.11 lossRX=0.14 rate=1.33Mbps size=1464
+00:42:03   thr5          rm1464 s101 ep1: mit=1.00 loss=0.95 lossRX=0.28 rate=10.00Mbps size=1464
+00:42:06 elapsed 0.63 h
+00:42:16 CELL 25/260: thrM rm1464 seed=101
+00:43:02   thrM          rm1464 s101 ep0: mit=0.00 loss=0.97 lossRX=0.64 rate=1.33Mbps size=1464
+00:43:42   thrM          rm1464 s101 ep1: mit=1.00 loss=0.95 lossRX=0.53 rate=10.00Mbps size=1464
+00:43:45 elapsed 0.66 h
+00:43:55 CELL 26/260: rule_fs rm1464 seed=101
+00:44:36   rule_fs       rm1464 s101 ep0: mit=0.01 loss=0.14 lossRX=0.13 rate=1.33Mbps size=1464
+00:45:19   rule_fs       rm1464 s101 ep1: mit=0.00 loss=1.00 lossRX=0.62 rate=10.00Mbps size=1464
+00:45:23 elapsed 0.68 h
+00:45:33 CELL 27/260: thrM orig seed=101
+00:46:18   thrM          orig   s101 ep0: mit=0.00 loss=0.97 lossRX=0.49 rate=1.33Mbps size=429
+00:46:58   thrM          orig   s101 ep1: mit=1.00 loss=0.97 lossRX=0.44 rate=10.00Mbps size=1247
+00:47:01 elapsed 0.71 h
+00:47:11 CELL 28/260: ot_cppo orig seed=101
+00:47:51   ot_cppo       orig   s101 ep0: mit=1.00 loss=0.02 lossRX=0.04 rate=1.33Mbps size=429
+00:48:26   ot_cppo       orig   s101 ep1: mit=1.00 loss=0.48 lossRX=0.28 rate=10.00Mbps size=1247
+00:48:30 elapsed 0.74 h
+00:48:40 CELL 29/260: clf rm1464 seed=101
+00:49:21   clf           rm1464 s101 ep0: mit=0.01 loss=0.11 lossRX=0.13 rate=1.33Mbps size=1464
+00:50:01   clf           rm1464 s101 ep1: mit=1.00 loss=0.85 lossRX=0.38 rate=10.00Mbps size=1464
+00:50:05 elapsed 0.76 h
+00:50:15 CELL 30/260: thrL rm1464 seed=101
+00:50:56   thrL          rm1464 s101 ep0: mit=0.01 loss=0.12 lossRX=0.14 rate=1.33Mbps size=1464
+00:51:36   thrL          rm1464 s101 ep1: mit=1.00 loss=0.99 lossRX=0.28 rate=10.00Mbps size=1464
+00:51:39 elapsed 0.79 h
+00:51:49 CELL 31/260: clf orig seed=101
+00:52:30   clf           orig   s101 ep0: mit=1.00 loss=0.03 lossRX=0.00 rate=1.33Mbps size=429
+00:53:13   clf           orig   s101 ep1: mit=1.00 loss=0.96 lossRX=0.48 rate=10.00Mbps size=1247
+00:53:17 elapsed 0.82 h
+00:53:27 CELL 32/260: ot_dqn orig seed=101
+00:54:07   ot_dqn        orig   s101 ep0: mit=1.00 loss=0.04 lossRX=0.00 rate=1.33Mbps size=429
+00:54:42   ot_dqn        orig   s101 ep1: mit=1.00 loss=0.49 lossRX=0.25 rate=10.00Mbps size=1247
+00:54:46 elapsed 0.84 h
+00:54:56 CELL 33/260: thr5 orig seed=101
+00:55:37   thr5          orig   s101 ep0: mit=0.00 loss=0.11 lossRX=0.13 rate=1.33Mbps size=429
+00:56:16   thr5          orig   s101 ep1: mit=1.00 loss=0.96 lossRX=0.26 rate=10.00Mbps size=1247
+00:56:20 elapsed 0.87 h
+00:56:30 CELL 34/260: ot_ppo_grad orig seed=101
+00:57:10   ot_ppo_grad   orig   s101 ep0: mit=1.00 loss=0.02 lossRX=0.04 rate=1.33Mbps size=429
+00:57:45   ot_ppo_grad   orig   s101 ep1: mit=1.00 loss=0.10 lossRX=0.06 rate=10.00Mbps size=1247
+00:57:49 elapsed 0.89 h
+00:57:59 CELL 35/260: ot_dqn rm1464 seed=101
+00:58:40   ot_dqn        rm1464 s101 ep0: mit=0.00 loss=0.13 lossRX=0.14 rate=1.33Mbps size=1464
+00:59:23   ot_dqn        rm1464 s101 ep1: mit=1.00 loss=1.00 lossRX=0.62 rate=10.00Mbps size=1464
+00:59:26 elapsed 0.92 h
+00:59:36 CELL 36/260: rule_fs orig seed=101
+01:00:17   rule_fs       orig   s101 ep0: mit=1.00 loss=0.02 lossRX=0.00 rate=1.33Mbps size=429
+01:00:54   rule_fs       orig   s101 ep1: mit=1.00 loss=0.08 lossRX=0.00 rate=10.00Mbps size=1247
+01:00:58 elapsed 0.94 h
+01:01:08 CELL 37/260: ot_ppo_grad rm1464 seed=102
+01:01:49   ot_ppo_grad   rm1464 s102 ep0: mit=0.00 loss=0.56 lossRX=0.57 rate=3.11Mbps size=1464
+01:02:27   ot_ppo_grad   rm1464 s102 ep1: mit=0.00 loss=0.44 lossRX=0.87 rate=1.74Mbps size=1464
+01:02:30 elapsed 0.97 h
+01:02:40 CELL 38/260: thrL rm1464 seed=102
+01:03:22   thrL          rm1464 s102 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.11Mbps size=1464
+01:03:59   thrL          rm1464 s102 ep1: mit=0.00 loss=0.46 lossRX=0.86 rate=1.74Mbps size=1464
+01:04:02 elapsed 0.99 h
+01:04:12 CELL 39/260: ot_ppo_binary orig seed=102
+01:04:53   ot_ppo_binary orig   s102 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=3.11Mbps size=547
+01:05:38   ot_ppo_binary orig   s102 ep1: mit=1.00 loss=0.75 lossRX=0.50 rate=1.74Mbps size=839
+01:05:42 elapsed 1.02 h
+01:05:52 CELL 40/260: thr5 rm1464 seed=102
+01:06:33   thr5          rm1464 s102 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.11Mbps size=1464
+01:07:12   thr5          rm1464 s102 ep1: mit=0.51 loss=0.63 lossRX=0.64 rate=1.74Mbps size=1464
+01:07:15 elapsed 1.05 h
+01:07:25 CELL 41/260: thr5 orig seed=102
+01:08:06   thr5          orig   s102 ep0: mit=0.00 loss=0.54 lossRX=0.56 rate=3.11Mbps size=547
+01:08:46   thr5          orig   s102 ep1: mit=0.51 loss=0.59 lossRX=0.65 rate=1.74Mbps size=839
+01:08:49 elapsed 1.07 h
+01:08:59 CELL 42/260: rule_fs rm1464 seed=102
+01:09:40   rule_fs       rm1464 s102 ep0: mit=0.00 loss=0.54 lossRX=0.57 rate=3.11Mbps size=1464
+01:10:18   rule_fs       rm1464 s102 ep1: mit=0.00 loss=0.45 lossRX=0.86 rate=1.74Mbps size=1464
+01:10:21 elapsed 1.10 h
+01:10:31 CELL 43/260: ot_ppo_grad orig seed=102
+01:11:12   ot_ppo_grad   orig   s102 ep0: mit=1.00 loss=0.07 lossRX=0.00 rate=3.11Mbps size=547
+01:11:57   ot_ppo_grad   orig   s102 ep1: mit=1.00 loss=0.75 lossRX=0.50 rate=1.74Mbps size=839
+01:12:01 elapsed 1.13 h
+01:12:11 CELL 44/260: ot_ppo_binary rm1464 seed=102
+01:12:52   ot_ppo_binary rm1464 s102 ep0: mit=0.00 loss=0.54 lossRX=0.57 rate=3.11Mbps size=1464
+01:13:28   ot_ppo_binary rm1464 s102 ep1: mit=0.00 loss=0.48 lossRX=0.87 rate=1.74Mbps size=1464
+01:13:32 elapsed 1.15 h
+01:13:42 CELL 45/260: ot_cppo rm1464 seed=102
+01:14:23   ot_cppo       rm1464 s102 ep0: mit=0.00 loss=0.56 lossRX=0.57 rate=3.11Mbps size=1464
+01:14:58   ot_cppo       rm1464 s102 ep1: mit=0.66 loss=0.05 lossRX=0.56 rate=1.74Mbps size=1464
+01:15:02 elapsed 1.18 h
+01:15:12 CELL 46/260: rule_fs orig seed=102
+01:15:53   rule_fs       orig   s102 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=3.11Mbps size=547
+01:16:38   rule_fs       orig   s102 ep1: mit=1.00 loss=0.75 lossRX=0.50 rate=1.74Mbps size=839
+01:16:41 elapsed 1.21 h
+01:16:51 CELL 47/260: thrL orig seed=102
+01:17:33   thrL          orig   s102 ep0: mit=0.00 loss=0.54 lossRX=0.56 rate=3.11Mbps size=547
+01:18:10   thrL          orig   s102 ep1: mit=0.00 loss=0.46 lossRX=0.86 rate=1.74Mbps size=839
+01:18:13 elapsed 1.23 h
+01:18:23 CELL 48/260: clf rm1464 seed=102
+01:19:04   clf           rm1464 s102 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.11Mbps size=1464
+01:19:42   clf           rm1464 s102 ep1: mit=0.00 loss=0.46 lossRX=0.87 rate=1.74Mbps size=1464
+01:19:45 elapsed 1.26 h
+01:19:55 CELL 49/260: ot_dqn orig seed=102
+01:20:36   ot_dqn        orig   s102 ep0: mit=1.00 loss=0.02 lossRX=0.00 rate=3.11Mbps size=547
+01:21:21   ot_dqn        orig   s102 ep1: mit=1.00 loss=0.74 lossRX=0.50 rate=1.74Mbps size=839
+01:21:24 elapsed 1.28 h
+01:21:34 CELL 50/260: ot_cppo orig seed=102
+01:22:14   ot_cppo       orig   s102 ep0: mit=1.00 loss=0.01 lossRX=0.02 rate=3.11Mbps size=547
+01:23:00   ot_cppo       orig   s102 ep1: mit=1.00 loss=0.74 lossRX=0.50 rate=1.74Mbps size=839
+01:23:03 elapsed 1.31 h
+01:23:13 CELL 51/260: clf orig seed=102
+01:23:54   clf           orig   s102 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=3.11Mbps size=547
+01:24:39   clf           orig   s102 ep1: mit=1.00 loss=1.00 lossRX=0.75 rate=1.74Mbps size=839
+01:24:42 elapsed 1.34 h
+01:24:52 CELL 52/260: thrM rm1464 seed=102
+01:25:38   thrM          rm1464 s102 ep0: mit=1.00 loss=0.96 lossRX=0.64 rate=3.11Mbps size=1464
+01:26:23   thrM          rm1464 s102 ep1: mit=0.74 loss=0.98 lossRX=0.73 rate=1.74Mbps size=1464
+01:26:26 elapsed 1.37 h
+01:26:36 CELL 53/260: ot_dqn rm1464 seed=102
+01:27:17   ot_dqn        rm1464 s102 ep0: mit=0.00 loss=0.55 lossRX=0.56 rate=3.11Mbps size=1464
+01:27:54   ot_dqn        rm1464 s102 ep1: mit=0.13 loss=0.39 lossRX=0.80 rate=1.74Mbps size=1464
+01:27:57 elapsed 1.39 h
+01:28:07 CELL 54/260: thrM orig seed=102
+01:28:53   thrM          orig   s102 ep0: mit=1.00 loss=0.95 lossRX=0.61 rate=3.11Mbps size=547
+01:29:38   thrM          orig   s102 ep1: mit=0.73 loss=0.98 lossRX=0.70 rate=1.74Mbps size=839
+01:29:41 elapsed 1.42 h
+01:29:51 CELL 55/260: ot_ppo_binary orig seed=103
+01:30:32   ot_ppo_binary orig   s103 ep0: mit=1.00 loss=0.05 lossRX=0.00 rate=2.00Mbps size=578
+01:31:17   ot_ppo_binary orig   s103 ep1: mit=1.00 loss=0.77 lossRX=0.50 rate=5.62Mbps size=494
+01:31:21 elapsed 1.45 h
+01:31:31 CELL 56/260: ot_ppo_grad rm1464 seed=103
+01:32:12   ot_ppo_grad   rm1464 s103 ep0: mit=0.00 loss=0.28 lossRX=0.30 rate=2.00Mbps size=1464
+01:32:52   ot_ppo_grad   rm1464 s103 ep1: mit=0.00 loss=0.64 lossRX=0.82 rate=5.62Mbps size=1464
+01:32:56 elapsed 1.48 h
+01:33:06 CELL 57/260: thrM orig seed=103
+01:33:51   thrM          orig   s103 ep0: mit=0.00 loss=0.96 lossRX=0.64 rate=2.00Mbps size=578
+01:34:31   thrM          orig   s103 ep1: mit=1.00 loss=0.78 lossRX=0.65 rate=5.62Mbps size=494
+01:34:35 elapsed 1.50 h
+01:34:45 CELL 58/260: thrL rm1464 seed=103
+01:35:26   thrL          rm1464 s103 ep0: mit=0.00 loss=0.28 lossRX=0.30 rate=2.00Mbps size=1464
+01:36:02   thrL          rm1464 s103 ep1: mit=0.58 loss=0.45 lossRX=0.65 rate=5.62Mbps size=1464
+01:36:06 elapsed 1.53 h
+01:36:16 CELL 59/260: thr5 orig seed=103
+01:36:56   thr5          orig   s103 ep0: mit=0.00 loss=0.26 lossRX=0.29 rate=2.00Mbps size=578
+01:37:36   thr5          orig   s103 ep1: mit=1.00 loss=0.74 lossRX=0.46 rate=5.62Mbps size=494
+01:37:40 elapsed 1.56 h
+01:37:50 CELL 60/260: clf orig seed=103
+01:38:30   clf           orig   s103 ep0: mit=1.00 loss=0.05 lossRX=0.00 rate=2.00Mbps size=578
+01:39:16   clf           orig   s103 ep1: mit=1.00 loss=1.00 lossRX=0.78 rate=5.62Mbps size=494
+01:39:19 elapsed 1.58 h
+01:39:29 CELL 61/260: ot_ppo_binary rm1464 seed=103
+01:40:10   ot_ppo_binary rm1464 s103 ep0: mit=0.00 loss=0.27 lossRX=0.29 rate=2.00Mbps size=1464
+01:40:51   ot_ppo_binary rm1464 s103 ep1: mit=0.00 loss=0.64 lossRX=0.84 rate=5.62Mbps size=1464
+01:40:55 elapsed 1.61 h
+01:41:05 CELL 62/260: thrM rm1464 seed=103
+01:41:49   thrM          rm1464 s103 ep0: mit=0.00 loss=0.89 lossRX=0.67 rate=2.00Mbps size=1464
+01:42:30   thrM          rm1464 s103 ep1: mit=1.00 loss=0.83 lossRX=0.50 rate=5.62Mbps size=1464
+01:42:34 elapsed 1.64 h
+01:42:44 CELL 63/260: rule_fs rm1464 seed=103
+01:43:25   rule_fs       rm1464 s103 ep0: mit=0.00 loss=0.27 lossRX=0.29 rate=2.00Mbps size=1464
+01:44:05   rule_fs       rm1464 s103 ep1: mit=0.00 loss=0.64 lossRX=0.85 rate=5.62Mbps size=1464
+01:44:09 elapsed 1.66 h
+01:44:19 CELL 64/260: ot_cppo orig seed=103
+01:44:59   ot_cppo       orig   s103 ep0: mit=1.00 loss=0.05 lossRX=0.00 rate=2.00Mbps size=578
+01:45:45   ot_cppo       orig   s103 ep1: mit=1.00 loss=0.77 lossRX=0.50 rate=5.62Mbps size=494
+01:45:48 elapsed 1.69 h
+01:45:58 CELL 65/260: ot_dqn orig seed=103
+01:46:38   ot_dqn        orig   s103 ep0: mit=1.00 loss=0.03 lossRX=0.04 rate=2.00Mbps size=578
+01:47:23   ot_dqn        orig   s103 ep1: mit=1.00 loss=0.76 lossRX=0.50 rate=5.62Mbps size=494
+01:47:27 elapsed 1.72 h
+01:47:37 CELL 66/260: thr5 rm1464 seed=103
+01:48:19   thr5          rm1464 s103 ep0: mit=0.00 loss=0.29 lossRX=0.30 rate=2.00Mbps size=1464
+01:48:59   thr5          rm1464 s103 ep1: mit=1.00 loss=0.81 lossRX=0.40 rate=5.62Mbps size=1464
+01:49:02 elapsed 1.74 h
+01:49:12 CELL 67/260: ot_dqn rm1464 seed=103
+01:49:53   ot_dqn        rm1464 s103 ep0: mit=0.00 loss=0.27 lossRX=0.30 rate=2.00Mbps size=1464
+01:50:31   ot_dqn        rm1464 s103 ep1: mit=0.39 loss=0.65 lossRX=0.82 rate=5.62Mbps size=1464
+01:50:34 elapsed 1.77 h
+01:50:44 CELL 68/260: clf rm1464 seed=103
+01:51:25   clf           rm1464 s103 ep0: mit=0.00 loss=0.28 lossRX=0.30 rate=2.00Mbps size=1464
+01:52:03   clf           rm1464 s103 ep1: mit=0.58 loss=0.41 lossRX=0.63 rate=5.62Mbps size=1464
+01:52:06 elapsed 1.80 h
+01:52:16 CELL 69/260: ot_cppo rm1464 seed=103
+01:52:57   ot_cppo       rm1464 s103 ep0: mit=0.00 loss=0.26 lossRX=0.30 rate=2.00Mbps size=1464
+01:53:36   ot_cppo       rm1464 s103 ep1: mit=0.00 loss=0.66 lossRX=0.83 rate=5.62Mbps size=1464
+01:53:40 elapsed 1.82 h
+01:53:50 CELL 70/260: thrL orig seed=103
+01:54:30   thrL          orig   s103 ep0: mit=0.00 loss=0.27 lossRX=0.29 rate=2.00Mbps size=578
+01:55:06   thrL          orig   s103 ep1: mit=0.58 loss=0.42 lossRX=0.60 rate=5.62Mbps size=494
+01:55:09 elapsed 1.85 h
+01:55:19 CELL 71/260: rule_fs orig seed=103
+01:56:00   rule_fs       orig   s103 ep0: mit=1.00 loss=0.04 lossRX=0.00 rate=2.00Mbps size=578
+01:56:45   rule_fs       orig   s103 ep1: mit=1.00 loss=0.78 lossRX=0.50 rate=5.62Mbps size=494
+01:56:49 elapsed 1.87 h
+01:56:59 CELL 72/260: ot_ppo_grad orig seed=103
+01:57:40   ot_ppo_grad   orig   s103 ep0: mit=1.00 loss=0.04 lossRX=0.00 rate=2.00Mbps size=578
+01:58:25   ot_ppo_grad   orig   s103 ep1: mit=1.00 loss=0.77 lossRX=0.50 rate=5.62Mbps size=494
+01:58:29 elapsed 1.90 h
+01:58:39 CELL 73/260: thrL rm1464 seed=104
+01:59:21   thrL          rm1464 s104 ep0: mit=0.00 loss=0.58 lossRX=0.58 rate=3.14Mbps size=1464
+02:00:00   thrL          rm1464 s104 ep1: mit=1.00 loss=0.92 lossRX=0.52 rate=10.00Mbps size=1464
+02:00:04 elapsed 1.93 h
+02:00:14 CELL 74/260: thrM orig seed=104
+02:00:59   thrM          orig   s104 ep0: mit=1.00 loss=0.96 lossRX=0.45 rate=3.14Mbps size=405
+02:01:40   thrM          orig   s104 ep1: mit=1.00 loss=0.95 lossRX=0.47 rate=10.00Mbps size=885
+02:01:44 elapsed 1.96 h
+02:01:54 CELL 75/260: ot_ppo_grad orig seed=104
+02:02:34   ot_ppo_grad   orig   s104 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=3.14Mbps size=405
+02:03:11   ot_ppo_grad   orig   s104 ep1: mit=1.00 loss=0.08 lossRX=0.00 rate=10.00Mbps size=885
+02:03:15 elapsed 1.98 h
+02:03:25 CELL 76/260: clf orig seed=104
+02:04:05   clf           orig   s104 ep0: mit=1.00 loss=0.05 lossRX=0.00 rate=3.14Mbps size=405
+02:04:48   clf           orig   s104 ep1: mit=1.00 loss=0.96 lossRX=0.41 rate=10.00Mbps size=885
+02:04:51 elapsed 2.01 h
+02:05:01 CELL 77/260: ot_ppo_binary rm1464 seed=104
+02:05:43   ot_ppo_binary rm1464 s104 ep0: mit=0.00 loss=0.55 lossRX=0.58 rate=3.14Mbps size=1464
+02:06:18   ot_ppo_binary rm1464 s104 ep1: mit=1.00 loss=0.47 lossRX=0.47 rate=10.00Mbps size=1464
+02:06:22 elapsed 2.03 h
+02:06:32 CELL 78/260: clf rm1464 seed=104
+02:07:13   clf           rm1464 s104 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.14Mbps size=1464
+02:07:55   clf           rm1464 s104 ep1: mit=1.00 loss=0.93 lossRX=0.64 rate=10.00Mbps size=1464
+02:07:59 elapsed 2.06 h
+02:08:09 CELL 79/260: ot_ppo_grad rm1464 seed=104
+02:08:50   ot_ppo_grad   rm1464 s104 ep0: mit=0.00 loss=0.53 lossRX=0.57 rate=3.14Mbps size=1464
+02:09:34   ot_ppo_grad   rm1464 s104 ep1: mit=0.01 loss=1.00 lossRX=0.81 rate=10.00Mbps size=1464
+02:09:38 elapsed 2.09 h
+02:09:48 CELL 80/260: thr5 rm1464 seed=104
+02:10:29   thr5          rm1464 s104 ep0: mit=0.00 loss=0.55 lossRX=0.58 rate=3.14Mbps size=1464
+02:11:09   thr5          rm1464 s104 ep1: mit=1.00 loss=0.97 lossRX=0.46 rate=10.00Mbps size=1464
+02:11:12 elapsed 2.11 h
+02:11:22 CELL 81/260: ot_dqn orig seed=104
+02:12:03   ot_dqn        orig   s104 ep0: mit=1.00 loss=0.05 lossRX=0.00 rate=3.14Mbps size=405
+02:12:38   ot_dqn        orig   s104 ep1: mit=1.00 loss=0.48 lossRX=0.22 rate=10.00Mbps size=885
+02:12:42 elapsed 2.14 h
+02:12:52 CELL 82/260: ot_ppo_binary orig seed=104
+02:13:32   ot_ppo_binary orig   s104 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=3.14Mbps size=405
+02:14:09   ot_ppo_binary orig   s104 ep1: mit=1.00 loss=0.10 lossRX=0.00 rate=10.00Mbps size=885
+02:14:12 elapsed 2.16 h
+02:14:22 CELL 83/260: thrL orig seed=104
+02:15:03   thrL          orig   s104 ep0: mit=0.00 loss=0.52 lossRX=0.56 rate=3.14Mbps size=405
+02:15:41   thrL          orig   s104 ep1: mit=1.00 loss=0.67 lossRX=0.41 rate=10.00Mbps size=885
+02:15:45 elapsed 2.19 h
+02:15:55 CELL 84/260: ot_dqn rm1464 seed=104
+02:16:36   ot_dqn        rm1464 s104 ep0: mit=0.00 loss=0.57 lossRX=0.58 rate=3.14Mbps size=1464
+02:17:20   ot_dqn        rm1464 s104 ep1: mit=0.58 loss=0.88 lossRX=0.69 rate=10.00Mbps size=1464
+02:17:24 elapsed 2.22 h
+02:17:34 CELL 85/260: ot_cppo rm1464 seed=104
+02:18:15   ot_cppo       rm1464 s104 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.14Mbps size=1464
+02:18:58   ot_cppo       rm1464 s104 ep1: mit=1.00 loss=1.00 lossRX=0.81 rate=10.00Mbps size=1464
+02:19:02 elapsed 2.24 h
+02:19:12 CELL 86/260: thrM rm1464 seed=104
+02:19:57   thrM          rm1464 s104 ep0: mit=1.00 loss=0.96 lossRX=0.49 rate=3.14Mbps size=1464
+02:20:37   thrM          rm1464 s104 ep1: mit=0.99 loss=0.94 lossRX=0.40 rate=10.00Mbps size=1464
+02:20:40 elapsed 2.27 h
+02:20:50 CELL 87/260: ot_cppo orig seed=104
+02:21:30   ot_cppo       orig   s104 ep0: mit=1.00 loss=0.04 lossRX=0.04 rate=3.14Mbps size=405
+02:22:06   ot_cppo       orig   s104 ep1: mit=1.00 loss=0.48 lossRX=0.29 rate=10.00Mbps size=885
+02:22:09 elapsed 2.30 h
+02:22:19 CELL 88/260: rule_fs rm1464 seed=104
+02:23:00   rule_fs       rm1464 s104 ep0: mit=0.00 loss=0.58 lossRX=0.58 rate=3.14Mbps size=1464
+02:23:44   rule_fs       rm1464 s104 ep1: mit=0.00 loss=1.00 lossRX=0.81 rate=10.00Mbps size=1464
+02:23:48 elapsed 2.32 h
+02:23:58 CELL 89/260: rule_fs orig seed=104
+02:24:38   rule_fs       orig   s104 ep0: mit=1.00 loss=0.05 lossRX=0.00 rate=3.14Mbps size=405
+02:25:15   rule_fs       orig   s104 ep1: mit=1.00 loss=0.10 lossRX=0.00 rate=10.00Mbps size=885
+02:25:18 elapsed 2.35 h
+02:25:28 CELL 90/260: thr5 orig seed=104
+02:26:08   thr5          orig   s104 ep0: mit=0.00 loss=0.52 lossRX=0.57 rate=3.14Mbps size=405
+02:26:48   thr5          orig   s104 ep1: mit=1.00 loss=0.90 lossRX=0.41 rate=10.00Mbps size=885
+02:26:52 elapsed 2.38 h
+02:27:02 CELL 91/260: ot_ppo_binary rm1464 seed=105
+02:27:43   ot_ppo_binary rm1464 s105 ep0: mit=0.00 loss=0.63 lossRX=0.63 rate=3.41Mbps size=1464
+02:28:19   ot_ppo_binary rm1464 s105 ep1: mit=0.59 loss=0.61 lossRX=0.63 rate=3.24Mbps size=1464
+02:28:23 elapsed 2.40 h
+02:28:33 CELL 92/260: ot_cppo rm1464 seed=105
+02:29:14   ot_cppo       rm1464 s105 ep0: mit=0.00 loss=0.61 lossRX=0.64 rate=3.41Mbps size=1464
+02:29:50   ot_cppo       rm1464 s105 ep1: mit=0.93 loss=0.07 lossRX=0.26 rate=3.24Mbps size=1464
+02:29:54 elapsed 2.43 h
+02:30:04 CELL 93/260: rule_fs rm1464 seed=105
+02:30:45   rule_fs       rm1464 s105 ep0: mit=0.00 loss=0.62 lossRX=0.64 rate=3.41Mbps size=1464
+02:31:24   rule_fs       rm1464 s105 ep1: mit=0.00 loss=0.98 lossRX=0.82 rate=3.24Mbps size=1464
+02:31:27 elapsed 2.45 h
+02:31:37 CELL 94/260: ot_cppo orig seed=105
+02:32:18   ot_cppo       orig   s105 ep0: mit=1.00 loss=0.04 lossRX=0.00 rate=3.41Mbps size=712
+02:32:54   ot_cppo       orig   s105 ep1: mit=1.00 loss=0.04 lossRX=0.00 rate=3.24Mbps size=1268
+02:32:57 elapsed 2.48 h
+02:33:07 CELL 95/260: ot_ppo_grad rm1464 seed=105
+02:33:50   ot_ppo_grad   rm1464 s105 ep0: mit=0.00 loss=0.63 lossRX=0.63 rate=3.41Mbps size=1464
+02:34:27   ot_ppo_grad   rm1464 s105 ep1: mit=0.39 loss=0.75 lossRX=0.70 rate=3.24Mbps size=1464
+02:34:30 elapsed 2.50 h
+02:34:40 CELL 96/260: rule_fs orig seed=105
+02:35:21   rule_fs       orig   s105 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=3.41Mbps size=712
+02:35:57   rule_fs       orig   s105 ep1: mit=1.00 loss=0.02 lossRX=0.00 rate=3.24Mbps size=1268
+02:36:01 elapsed 2.53 h
+02:36:11 CELL 97/260: thr5 rm1464 seed=105
+02:36:52   thr5          rm1464 s105 ep0: mit=0.00 loss=0.63 lossRX=0.64 rate=3.41Mbps size=1464
+02:37:32   thr5          rm1464 s105 ep1: mit=1.00 loss=0.95 lossRX=0.51 rate=3.24Mbps size=1464
+02:37:36 elapsed 2.55 h
+02:37:46 CELL 98/260: ot_dqn orig seed=105
+02:38:26   ot_dqn        orig   s105 ep0: mit=1.00 loss=0.03 lossRX=0.03 rate=3.41Mbps size=712
+02:39:01   ot_dqn        orig   s105 ep1: mit=1.00 loss=0.04 lossRX=0.00 rate=3.24Mbps size=1268
+02:39:05 elapsed 2.58 h
+02:39:15 CELL 99/260: thrL orig seed=105
+02:39:55   thrL          orig   s105 ep0: mit=0.00 loss=0.63 lossRX=0.63 rate=3.41Mbps size=712
+02:40:36   thrL          orig   s105 ep1: mit=1.00 loss=0.84 lossRX=0.52 rate=3.24Mbps size=1268
+02:40:40 elapsed 2.61 h
+02:40:50 CELL 100/260: ot_ppo_grad orig seed=105
+02:41:30   ot_ppo_grad   orig   s105 ep0: mit=1.00 loss=0.03 lossRX=0.03 rate=3.41Mbps size=712
+02:42:05   ot_ppo_grad   orig   s105 ep1: mit=1.00 loss=0.01 lossRX=0.03 rate=3.24Mbps size=1268
+02:42:08 elapsed 2.63 h
+02:42:18 CELL 101/260: thrM rm1464 seed=105
+02:43:04   thrM          rm1464 s105 ep0: mit=1.00 loss=0.96 lossRX=0.63 rate=3.41Mbps size=1464
+02:43:44   thrM          rm1464 s105 ep1: mit=1.00 loss=0.97 lossRX=0.52 rate=3.24Mbps size=1464
+02:43:47 elapsed 2.66 h
+02:43:57 CELL 102/260: clf rm1464 seed=105
+02:44:39   clf           rm1464 s105 ep0: mit=0.00 loss=0.63 lossRX=0.64 rate=3.41Mbps size=1464
+02:45:15   clf           rm1464 s105 ep1: mit=1.00 loss=0.01 lossRX=0.22 rate=3.24Mbps size=1464
+02:45:18 elapsed 2.68 h
+02:45:28 CELL 103/260: ot_ppo_binary orig seed=105
+02:46:16   ot_ppo_binary orig   s105 ep0: mit=1.00 loss=0.37 lossRX=0.34 rate=3.41Mbps size=712
+02:46:52   ot_ppo_binary orig   s105 ep1: mit=1.00 loss=0.04 lossRX=0.12 rate=3.24Mbps size=1268
+02:46:55 elapsed 2.71 h
+02:47:05 CELL 104/260: clf orig seed=105
+02:47:46   clf           orig   s105 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=3.41Mbps size=712
+02:48:22   clf           orig   s105 ep1: mit=1.00 loss=0.00 lossRX=0.00 rate=3.24Mbps size=1268
+02:48:26 elapsed 2.73 h
+02:48:36 CELL 105/260: thrM orig seed=105
+02:49:21   thrM          orig   s105 ep0: mit=1.00 loss=0.96 lossRX=0.62 rate=3.41Mbps size=712
+02:50:01   thrM          orig   s105 ep1: mit=1.00 loss=0.87 lossRX=0.60 rate=3.24Mbps size=1268
+02:50:05 elapsed 2.76 h
+02:50:15 CELL 106/260: thr5 orig seed=105
+02:50:55   thr5          orig   s105 ep0: mit=0.00 loss=0.62 lossRX=0.63 rate=3.41Mbps size=712
+02:51:36   thr5          orig   s105 ep1: mit=1.00 loss=0.82 lossRX=0.52 rate=3.24Mbps size=1268
+02:51:40 elapsed 2.79 h
+02:51:50 CELL 107/260: thrL rm1464 seed=105
+02:52:32   thrL          rm1464 s105 ep0: mit=0.00 loss=0.62 lossRX=0.64 rate=3.41Mbps size=1464
+02:53:08   thrL          rm1464 s105 ep1: mit=1.00 loss=0.00 lossRX=0.22 rate=3.24Mbps size=1464
+02:53:11 elapsed 2.81 h
+02:53:21 CELL 108/260: ot_dqn rm1464 seed=105
+02:54:03   ot_dqn        rm1464 s105 ep0: mit=0.00 loss=0.62 lossRX=0.64 rate=3.41Mbps size=1464
+02:54:39   ot_dqn        rm1464 s105 ep1: mit=0.39 loss=0.75 lossRX=0.70 rate=3.24Mbps size=1464
+02:54:43 elapsed 2.84 h
+02:54:53 CELL 109/260: ot_ppo_grad orig seed=106
+02:55:33   ot_ppo_grad   orig   s106 ep0: mit=1.00 loss=0.01 lossRX=0.04 rate=1.61Mbps size=514
+02:56:18   ot_ppo_grad   orig   s106 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1124
+02:56:21 elapsed 2.87 h
+02:56:31 CELL 110/260: clf rm1464 seed=106
+02:57:13   clf           rm1464 s106 ep0: mit=0.00 loss=0.16 lossRX=0.20 rate=1.61Mbps size=1464
+02:57:51   clf           rm1464 s106 ep1: mit=1.00 loss=0.62 lossRX=0.46 rate=10.00Mbps size=1464
+02:57:55 elapsed 2.89 h
+02:58:05 CELL 111/260: ot_ppo_binary rm1464 seed=106
+02:58:46   ot_ppo_binary rm1464 s106 ep0: mit=0.00 loss=0.15 lossRX=0.20 rate=1.61Mbps size=1464
+02:59:29   ot_ppo_binary rm1464 s106 ep1: mit=0.25 loss=0.59 lossRX=1.00 rate=10.00Mbps size=1464
+02:59:32 elapsed 2.92 h
+02:59:42 CELL 112/260: ot_dqn rm1464 seed=106
+03:00:24   ot_dqn        rm1464 s106 ep0: mit=0.00 loss=0.22 lossRX=0.21 rate=1.61Mbps size=1464
+03:00:59   ot_dqn        rm1464 s106 ep1: mit=1.00 loss=0.09 lossRX=0.38 rate=10.00Mbps size=1464
+03:01:03 elapsed 2.94 h
+03:01:13 CELL 113/260: thrL orig seed=106
+03:01:54   thrL          orig   s106 ep0: mit=0.00 loss=0.16 lossRX=0.20 rate=1.61Mbps size=514
+03:02:34   thrL          orig   s106 ep1: mit=1.00 loss=0.77 lossRX=0.55 rate=10.00Mbps size=1124
+03:02:38 elapsed 2.97 h
+03:02:48 CELL 114/260: clf orig seed=106
+03:03:28   clf           orig   s106 ep0: mit=1.00 loss=0.05 lossRX=0.00 rate=1.61Mbps size=514
+03:04:14   clf           orig   s106 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1124
+03:04:17 elapsed 3.00 h
+03:04:27 CELL 115/260: ot_dqn orig seed=106
+03:05:07   ot_dqn        orig   s106 ep0: mit=1.00 loss=0.03 lossRX=0.00 rate=1.61Mbps size=514
+03:05:53   ot_dqn        orig   s106 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1124
+03:05:56 elapsed 3.03 h
+03:06:06 CELL 116/260: rule_fs orig seed=106
+03:06:47   rule_fs       orig   s106 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=1.61Mbps size=514
+03:07:32   rule_fs       orig   s106 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1124
+03:07:36 elapsed 3.05 h
+03:07:46 CELL 117/260: thrM rm1464 seed=106
+03:08:31   thrM          rm1464 s106 ep0: mit=0.00 loss=1.00 lossRX=0.66 rate=1.61Mbps size=1464
+03:09:12   thrM          rm1464 s106 ep1: mit=1.00 loss=0.79 lossRX=0.70 rate=10.00Mbps size=1464
+03:09:16 elapsed 3.08 h
+03:09:26 CELL 118/260: rule_fs rm1464 seed=106
+03:10:07   rule_fs       rm1464 s106 ep0: mit=0.00 loss=0.14 lossRX=0.20 rate=1.61Mbps size=1464
+03:10:52   rule_fs       rm1464 s106 ep1: mit=0.00 loss=0.58 lossRX=1.00 rate=10.00Mbps size=1464
+03:10:55 elapsed 3.11 h
+03:11:05 CELL 119/260: thrL rm1464 seed=106
+03:11:47   thrL          rm1464 s106 ep0: mit=0.00 loss=0.24 lossRX=0.21 rate=1.61Mbps size=1464
+03:12:26   thrL          rm1464 s106 ep1: mit=1.00 loss=0.76 lossRX=0.55 rate=10.00Mbps size=1464
+03:12:30 elapsed 3.14 h
+03:12:40 CELL 120/260: thr5 rm1464 seed=106
+03:13:21   thr5          rm1464 s106 ep0: mit=0.00 loss=0.16 lossRX=0.21 rate=1.61Mbps size=1464
+03:14:00   thr5          rm1464 s106 ep1: mit=1.00 loss=0.66 lossRX=0.57 rate=10.00Mbps size=1464
+03:14:04 elapsed 3.16 h
+03:14:14 CELL 121/260: thrM orig seed=106
+03:14:59   thrM          orig   s106 ep0: mit=0.00 loss=1.00 lossRX=0.57 rate=1.61Mbps size=514
+03:15:40   thrM          orig   s106 ep1: mit=1.00 loss=0.72 lossRX=0.66 rate=10.00Mbps size=1124
+03:15:44 elapsed 3.19 h
+03:15:54 CELL 122/260: ot_ppo_binary orig seed=106
+03:16:34   ot_ppo_binary orig   s106 ep0: mit=1.00 loss=0.05 lossRX=0.00 rate=1.61Mbps size=514
+03:17:20   ot_ppo_binary orig   s106 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1124
+03:17:23 elapsed 3.22 h
+03:17:33 CELL 123/260: ot_cppo orig seed=106
+03:18:13   ot_cppo       orig   s106 ep0: mit=1.00 loss=0.02 lossRX=0.03 rate=1.61Mbps size=514
+03:18:59   ot_cppo       orig   s106 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1124
+03:19:02 elapsed 3.24 h
+03:19:12 CELL 124/260: ot_cppo rm1464 seed=106
+03:19:54   ot_cppo       rm1464 s106 ep0: mit=0.00 loss=0.15 lossRX=0.20 rate=1.61Mbps size=1464
+03:20:30   ot_cppo       rm1464 s106 ep1: mit=0.94 loss=0.13 lossRX=0.52 rate=10.00Mbps size=1464
+03:20:33 elapsed 3.27 h
+03:20:43 CELL 125/260: thr5 orig seed=106
+03:21:25   thr5          orig   s106 ep0: mit=0.00 loss=0.16 lossRX=0.20 rate=1.61Mbps size=514
+03:22:04   thr5          orig   s106 ep1: mit=1.00 loss=0.75 lossRX=0.50 rate=10.00Mbps size=1124
+03:22:08 elapsed 3.30 h
+03:22:18 CELL 126/260: ot_ppo_grad rm1464 seed=106
+03:22:59   ot_ppo_grad   rm1464 s106 ep0: mit=0.00 loss=0.17 lossRX=0.20 rate=1.61Mbps size=1464
+03:23:35   ot_ppo_grad   rm1464 s106 ep1: mit=0.94 loss=0.13 lossRX=0.51 rate=10.00Mbps size=1464
+03:23:38 elapsed 3.32 h
+03:23:48 CELL 127/260: clf rm1464 seed=107
+03:24:29   clf           rm1464 s107 ep0: mit=0.00 loss=0.50 lossRX=0.52 rate=5.85Mbps size=1464
+03:25:14   clf           rm1464 s107 ep1: mit=0.00 loss=0.73 lossRX=0.91 rate=5.29Mbps size=1464
+03:25:18 elapsed 3.35 h
+03:25:28 CELL 128/260: thrL rm1464 seed=107
+03:26:12   thrL          rm1464 s107 ep0: mit=0.05 loss=0.94 lossRX=0.95 rate=5.85Mbps size=1464
+03:26:49   thrL          rm1464 s107 ep1: mit=0.65 loss=0.50 lossRX=0.76 rate=5.29Mbps size=1464
+03:26:53 elapsed 3.38 h
+03:27:03 CELL 129/260: thrM rm1464 seed=107
+03:27:48   thrM          rm1464 s107 ep0: mit=1.00 loss=0.95 lossRX=0.57 rate=5.85Mbps size=1464
+03:28:29   thrM          rm1464 s107 ep1: mit=1.00 loss=0.95 lossRX=0.77 rate=5.29Mbps size=1464
+03:28:32 elapsed 3.40 h
+03:28:42 CELL 130/260: ot_dqn rm1464 seed=107
+03:29:23   ot_dqn        rm1464 s107 ep0: mit=0.31 loss=0.76 lossRX=0.77 rate=5.85Mbps size=1464
+03:30:08   ot_dqn        rm1464 s107 ep1: mit=0.70 loss=0.73 lossRX=0.94 rate=5.29Mbps size=1464
+03:30:12 elapsed 3.43 h
+03:30:22 CELL 131/260: ot_ppo_grad orig seed=107
+03:31:03   ot_ppo_grad   orig   s107 ep0: mit=1.00 loss=0.13 lossRX=0.00 rate=5.85Mbps size=860
+03:31:47   ot_ppo_grad   orig   s107 ep1: mit=1.00 loss=1.00 lossRX=0.74 rate=5.29Mbps size=961
+03:31:51 elapsed 3.46 h
+03:32:01 CELL 132/260: thr5 orig seed=107
+03:32:45   thr5          orig   s107 ep0: mit=1.00 loss=0.95 lossRX=0.38 rate=5.85Mbps size=860
+03:33:25   thr5          orig   s107 ep1: mit=1.00 loss=1.00 lossRX=0.68 rate=5.29Mbps size=961
+03:33:29 elapsed 3.49 h
+03:33:39 CELL 133/260: ot_cppo rm1464 seed=107
+03:34:20   ot_cppo       rm1464 s107 ep0: mit=0.92 loss=0.28 lossRX=0.17 rate=5.85Mbps size=1464
+03:35:05   ot_cppo       rm1464 s107 ep1: mit=0.71 loss=0.97 lossRX=0.83 rate=5.29Mbps size=1464
+03:35:09 elapsed 3.51 h
+03:35:19 CELL 134/260: ot_dqn orig seed=107
+03:36:00   ot_dqn        orig   s107 ep0: mit=1.00 loss=0.14 lossRX=0.00 rate=5.85Mbps size=860
+03:36:45   ot_dqn        orig   s107 ep1: mit=1.00 loss=1.00 lossRX=0.76 rate=5.29Mbps size=961
+03:36:48 elapsed 3.54 h
+03:36:58 CELL 135/260: ot_cppo orig seed=107
+03:37:38   ot_cppo       orig   s107 ep0: mit=1.00 loss=0.48 lossRX=0.52 rate=5.85Mbps size=860
+03:38:14   ot_cppo       orig   s107 ep1: mit=1.00 loss=0.48 lossRX=0.52 rate=5.29Mbps size=961
+03:38:17 elapsed 3.57 h
+03:38:27 CELL 136/260: thr5 rm1464 seed=107
+03:39:11   thr5          rm1464 s107 ep0: mit=1.00 loss=0.81 lossRX=0.25 rate=5.85Mbps size=1464
+03:39:50   thr5          rm1464 s107 ep1: mit=1.00 loss=0.86 lossRX=nan rate=5.29Mbps size=1464
+03:39:53 elapsed 3.59 h
+03:40:03 CELL 137/260: clf orig seed=107
+03:40:44   clf           orig   s107 ep0: mit=1.00 loss=0.09 lossRX=0.00 rate=5.85Mbps size=860
+03:41:27   clf           orig   s107 ep1: mit=1.00 loss=0.96 lossRX=0.72 rate=5.29Mbps size=961
+03:41:30 elapsed 3.62 h
+03:41:40 CELL 138/260: rule_fs orig seed=107
+03:42:21   rule_fs       orig   s107 ep0: mit=1.00 loss=0.15 lossRX=0.00 rate=5.85Mbps size=860
+03:42:57   rule_fs       orig   s107 ep1: mit=1.00 loss=0.52 lossRX=nan rate=5.29Mbps size=961
+03:43:00 elapsed 3.64 h
+03:43:10 CELL 139/260: thrL orig seed=107
+03:43:54   thrL          orig   s107 ep0: mit=0.85 loss=0.79 lossRX=0.34 rate=5.85Mbps size=860
+03:44:30   thrL          orig   s107 ep1: mit=0.65 loss=0.45 lossRX=0.58 rate=5.29Mbps size=961
+03:44:33 elapsed 3.67 h
+03:44:43 CELL 140/260: thrM orig seed=107
+03:45:29   thrM          orig   s107 ep0: mit=1.00 loss=0.97 lossRX=0.55 rate=5.85Mbps size=860
+03:46:10   thrM          orig   s107 ep1: mit=1.00 loss=0.93 lossRX=0.78 rate=5.29Mbps size=961
+03:46:13 elapsed 3.70 h
+03:46:23 CELL 141/260: ot_ppo_binary orig seed=107
+03:47:04   ot_ppo_binary orig   s107 ep0: mit=1.00 loss=0.47 lossRX=0.50 rate=5.85Mbps size=860
+03:47:39   ot_ppo_binary orig   s107 ep1: mit=1.00 loss=0.47 lossRX=0.50 rate=5.29Mbps size=961
+03:47:43 elapsed 3.72 h
+03:47:53 CELL 142/260: ot_ppo_grad rm1464 seed=107
+03:48:41   ot_ppo_grad   rm1464 s107 ep0: mit=0.01 loss=1.00 lossRX=1.00 rate=5.85Mbps size=1464
+03:49:26   ot_ppo_grad   rm1464 s107 ep1: mit=0.00 loss=0.73 lossRX=1.00 rate=5.29Mbps size=1464
+03:49:30 elapsed 3.75 h
+03:49:40 CELL 143/260: ot_ppo_binary rm1464 seed=107
+03:50:25   ot_ppo_binary rm1464 s107 ep0: mit=0.00 loss=0.99 lossRX=1.00 rate=5.85Mbps size=1464
+03:51:11   ot_ppo_binary rm1464 s107 ep1: mit=0.00 loss=0.74 lossRX=1.00 rate=5.29Mbps size=1464
+03:51:14 elapsed 3.78 h
+03:51:24 CELL 144/260: rule_fs rm1464 seed=107
+03:52:09   rule_fs       rm1464 s107 ep0: mit=0.00 loss=0.99 lossRX=0.99 rate=5.85Mbps size=1464
+03:52:50   rule_fs       rm1464 s107 ep1: mit=0.00 loss=0.69 lossRX=1.00 rate=5.29Mbps size=1464
+03:52:54 elapsed 3.81 h
+03:53:04 CELL 145/260: clf orig seed=108
+03:53:52   clf           orig   s108 ep0: mit=1.00 loss=0.96 lossRX=0.89 rate=10.00Mbps size=803
+03:54:37   clf           orig   s108 ep1: mit=1.00 loss=1.00 lossRX=0.89 rate=2.91Mbps size=1238
+03:54:41 elapsed 3.84 h
+03:54:51 CELL 146/260: clf rm1464 seed=108
+03:55:39   clf           rm1464 s108 ep0: mit=1.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1464
+03:56:23   clf           rm1464 s108 ep1: mit=0.77 loss=1.00 lossRX=nan rate=2.91Mbps size=1464
+03:56:27 elapsed 3.87 h
+03:56:37 CELL 147/260: thr5 orig seed=108
+03:57:21   thr5          orig   s108 ep0: mit=1.00 loss=0.87 lossRX=0.41 rate=10.00Mbps size=803
+03:57:56   thr5          orig   s108 ep1: mit=0.77 loss=0.53 lossRX=nan rate=2.91Mbps size=1238
+03:58:00 elapsed 3.89 h
+03:58:10 CELL 148/260: ot_ppo_grad rm1464 seed=108
+03:59:00   ot_ppo_grad   rm1464 s108 ep0: mit=0.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1464
+03:59:45   ot_ppo_grad   rm1464 s108 ep1: mit=0.00 loss=0.74 lossRX=1.00 rate=2.91Mbps size=1464
+03:59:49 elapsed 3.92 h
+03:59:59 CELL 149/260: rule_fs rm1464 seed=108
+04:00:47   rule_fs       rm1464 s108 ep0: mit=0.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1464
+04:01:29   rule_fs       rm1464 s108 ep1: mit=0.00 loss=0.76 lossRX=nan rate=2.91Mbps size=1464
+04:01:33 elapsed 3.95 h
+04:01:43 CELL 150/260: thrM rm1464 seed=108
+04:02:28   thrM          rm1464 s108 ep0: mit=1.00 loss=0.97 lossRX=0.63 rate=10.00Mbps size=1464
+04:03:07   thrM          rm1464 s108 ep1: mit=1.00 loss=0.96 lossRX=0.81 rate=2.91Mbps size=1464
+04:03:11 elapsed 3.98 h
+04:03:21 CELL 151/260: ot_dqn orig seed=108
+04:04:11   ot_dqn        orig   s108 ep0: mit=1.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=803
+04:04:56   ot_dqn        orig   s108 ep1: mit=0.98 loss=1.00 lossRX=nan rate=2.91Mbps size=1238
+04:05:00 elapsed 4.01 h
+04:05:10 CELL 152/260: ot_cppo orig seed=108
+04:05:50   ot_cppo       orig   s108 ep0: mit=1.00 loss=0.47 lossRX=0.50 rate=10.00Mbps size=803
+04:06:35   ot_cppo       orig   s108 ep1: mit=0.77 loss=1.00 lossRX=nan rate=2.91Mbps size=1238
+04:06:39 elapsed 4.04 h
+04:06:49 CELL 153/260: ot_ppo_grad orig seed=108
+04:07:37   ot_ppo_grad   orig   s108 ep0: mit=1.00 loss=0.76 lossRX=0.50 rate=10.00Mbps size=803
+04:08:21   ot_ppo_grad   orig   s108 ep1: mit=0.77 loss=1.00 lossRX=1.00 rate=2.91Mbps size=1238
+04:08:24 elapsed 4.07 h
+04:08:34 CELL 154/260: ot_ppo_binary rm1464 seed=108
+04:09:24   ot_ppo_binary rm1464 s108 ep0: mit=0.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1464
+04:10:09   ot_ppo_binary rm1464 s108 ep1: mit=0.00 loss=0.79 lossRX=nan rate=2.91Mbps size=1464
+04:10:12 elapsed 4.10 h
+04:10:22 CELL 155/260: thr5 rm1464 seed=108
+04:11:06   thr5          rm1464 s108 ep0: mit=1.00 loss=0.83 lossRX=0.32 rate=10.00Mbps size=1464
+04:11:41   thr5          rm1464 s108 ep1: mit=0.77 loss=0.53 lossRX=nan rate=2.91Mbps size=1464
+04:11:45 elapsed 4.12 h
+04:11:55 CELL 156/260: thrL rm1464 seed=108
+04:12:40   thrL          rm1464 s108 ep0: mit=1.00 loss=0.92 lossRX=0.22 rate=10.00Mbps size=1464
+04:13:19   thrL          rm1464 s108 ep1: mit=0.76 loss=0.95 lossRX=nan rate=2.91Mbps size=1464
+04:13:23 elapsed 4.15 h
+04:13:33 CELL 157/260: rule_fs orig seed=108
+04:14:14   rule_fs       orig   s108 ep0: mit=1.00 loss=0.13 lossRX=0.00 rate=10.00Mbps size=803
+04:14:50   rule_fs       orig   s108 ep1: mit=1.00 loss=0.67 lossRX=nan rate=2.91Mbps size=1238
+04:14:54 elapsed 4.18 h
+04:15:04 CELL 158/260: ot_cppo rm1464 seed=108
+04:15:54   ot_cppo       rm1464 s108 ep0: mit=0.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1464
+04:16:39   ot_cppo       rm1464 s108 ep1: mit=0.03 loss=0.73 lossRX=1.00 rate=2.91Mbps size=1464
+04:16:43 elapsed 4.21 h
+04:16:53 CELL 159/260: ot_dqn rm1464 seed=108
+04:17:41   ot_dqn        rm1464 s108 ep0: mit=0.58 loss=1.00 lossRX=1.00 rate=10.00Mbps size=1464
+04:18:26   ot_dqn        rm1464 s108 ep1: mit=0.44 loss=0.74 lossRX=nan rate=2.91Mbps size=1464
+04:18:29 elapsed 4.24 h
+04:18:39 CELL 160/260: ot_ppo_binary orig seed=108
+04:19:28   ot_ppo_binary orig   s108 ep0: mit=1.00 loss=1.00 lossRX=0.95 rate=10.00Mbps size=803
+04:20:14   ot_ppo_binary orig   s108 ep1: mit=0.77 loss=1.00 lossRX=nan rate=2.91Mbps size=1238
+04:20:17 elapsed 4.27 h
+04:20:27 CELL 161/260: thrL orig seed=108
+04:21:10   thrL          orig   s108 ep0: mit=1.00 loss=0.54 lossRX=0.16 rate=10.00Mbps size=803
+04:21:46   thrL          orig   s108 ep1: mit=0.77 loss=0.53 lossRX=0.56 rate=2.91Mbps size=1238
+04:21:49 elapsed 4.29 h
+04:21:59 CELL 162/260: thrM orig seed=108
+04:22:45   thrM          orig   s108 ep0: mit=1.00 loss=0.97 lossRX=0.59 rate=10.00Mbps size=803
+04:23:25   thrM          orig   s108 ep1: mit=1.00 loss=0.95 lossRX=nan rate=2.91Mbps size=1238
+04:23:29 elapsed 4.32 h
+04:23:39 CELL 163/260: thrM rm1464 seed=109
+04:24:24   thrM          rm1464 s109 ep0: mit=1.00 loss=0.87 lossRX=0.26 rate=3.06Mbps size=1464
+04:25:09   thrM          rm1464 s109 ep1: mit=1.00 loss=1.00 lossRX=0.65 rate=7.62Mbps size=1464
+04:25:13 elapsed 4.35 h
+04:25:23 CELL 164/260: thrL orig seed=109
+04:26:04   thrL          orig   s109 ep0: mit=0.00 loss=0.51 lossRX=0.54 rate=3.06Mbps size=496
+04:26:45   thrL          orig   s109 ep1: mit=1.00 loss=0.79 lossRX=0.55 rate=7.62Mbps size=765
+04:26:48 elapsed 4.37 h
+04:26:58 CELL 165/260: ot_dqn orig seed=109
+04:27:39   ot_dqn        orig   s109 ep0: mit=1.00 loss=0.07 lossRX=0.00 rate=3.06Mbps size=496
+04:28:25   ot_dqn        orig   s109 ep1: mit=1.00 loss=1.00 lossRX=0.78 rate=7.62Mbps size=765
+04:28:28 elapsed 4.40 h
+04:28:38 CELL 166/260: ot_dqn rm1464 seed=109
+04:29:19   ot_dqn        rm1464 s109 ep0: mit=0.00 loss=0.54 lossRX=0.55 rate=3.06Mbps size=1464
+04:30:00   ot_dqn        rm1464 s109 ep1: mit=0.53 loss=0.46 lossRX=0.87 rate=7.62Mbps size=1464
+04:30:03 elapsed 4.43 h
+04:30:13 CELL 167/260: ot_ppo_binary orig seed=109
+04:30:54   ot_ppo_binary orig   s109 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=3.06Mbps size=496
+04:31:39   ot_ppo_binary orig   s109 ep1: mit=1.00 loss=0.76 lossRX=0.50 rate=7.62Mbps size=765
+04:31:43 elapsed 4.46 h
+04:31:53 CELL 168/260: rule_fs orig seed=109
+04:32:33   rule_fs       orig   s109 ep0: mit=1.00 loss=0.07 lossRX=0.00 rate=3.06Mbps size=496
+04:33:18   rule_fs       orig   s109 ep1: mit=1.00 loss=0.77 lossRX=0.50 rate=7.62Mbps size=765
+04:33:22 elapsed 4.48 h
+04:33:32 CELL 169/260: clf rm1464 seed=109
+04:34:13   clf           rm1464 s109 ep0: mit=0.00 loss=0.54 lossRX=0.55 rate=3.06Mbps size=1464
+04:34:53   clf           rm1464 s109 ep1: mit=1.00 loss=0.79 lossRX=0.65 rate=7.62Mbps size=1464
+04:34:56 elapsed 4.51 h
+04:35:06 CELL 170/260: thrM orig seed=109
+04:35:52   thrM          orig   s109 ep0: mit=1.00 loss=0.96 lossRX=0.62 rate=3.06Mbps size=496
+04:36:37   thrM          orig   s109 ep1: mit=1.00 loss=0.98 lossRX=0.72 rate=7.62Mbps size=765
+04:36:40 elapsed 4.54 h
+04:36:50 CELL 171/260: ot_ppo_grad rm1464 seed=109
+04:37:32   ot_ppo_grad   rm1464 s109 ep0: mit=0.00 loss=0.53 lossRX=0.56 rate=3.06Mbps size=1464
+04:38:14   ot_ppo_grad   rm1464 s109 ep1: mit=0.00 loss=0.44 lossRX=0.90 rate=7.62Mbps size=1464
+04:38:17 elapsed 4.57 h
+04:38:27 CELL 172/260: ot_ppo_binary rm1464 seed=109
+04:39:09   ot_ppo_binary rm1464 s109 ep0: mit=0.00 loss=0.53 lossRX=0.55 rate=3.06Mbps size=1464
+04:39:52   ot_ppo_binary rm1464 s109 ep1: mit=0.00 loss=0.43 lossRX=0.89 rate=7.62Mbps size=1464
+04:39:56 elapsed 4.59 h
+04:40:06 CELL 173/260: thrL rm1464 seed=109
+04:40:47   thrL          rm1464 s109 ep0: mit=0.00 loss=0.54 lossRX=0.56 rate=3.06Mbps size=1464
+04:41:27   thrL          rm1464 s109 ep1: mit=1.00 loss=0.73 lossRX=0.62 rate=7.62Mbps size=1464
+04:41:30 elapsed 4.62 h
+04:41:40 CELL 174/260: thr5 rm1464 seed=109
+04:42:22   thr5          rm1464 s109 ep0: mit=0.00 loss=0.55 lossRX=0.55 rate=3.06Mbps size=1464
+04:43:02   thr5          rm1464 s109 ep1: mit=1.00 loss=0.76 lossRX=0.63 rate=7.62Mbps size=1464
+04:43:06 elapsed 4.65 h
+04:43:16 CELL 175/260: thr5 orig seed=109
+04:43:56   thr5          orig   s109 ep0: mit=0.00 loss=0.51 lossRX=0.55 rate=3.06Mbps size=496
+04:44:37   thr5          orig   s109 ep1: mit=1.00 loss=0.80 lossRX=0.56 rate=7.62Mbps size=765
+04:44:40 elapsed 4.67 h
+04:44:50 CELL 176/260: ot_cppo rm1464 seed=109
+04:45:31   ot_cppo       rm1464 s109 ep0: mit=0.00 loss=0.54 lossRX=0.56 rate=3.06Mbps size=1464
+04:46:07   ot_cppo       rm1464 s109 ep1: mit=0.97 loss=0.45 lossRX=0.78 rate=7.62Mbps size=1464
+04:46:10 elapsed 4.70 h
+04:46:20 CELL 177/260: ot_cppo orig seed=109
+04:47:00   ot_cppo       orig   s109 ep0: mit=1.00 loss=0.03 lossRX=0.03 rate=3.06Mbps size=496
+04:47:46   ot_cppo       orig   s109 ep1: mit=1.00 loss=0.75 lossRX=0.52 rate=7.62Mbps size=765
+04:47:49 elapsed 4.72 h
+04:47:59 CELL 178/260: ot_ppo_grad orig seed=109
+04:48:41   ot_ppo_grad   orig   s109 ep0: mit=1.00 loss=0.06 lossRX=0.00 rate=3.06Mbps size=496
+04:49:26   ot_ppo_grad   orig   s109 ep1: mit=1.00 loss=1.00 lossRX=0.77 rate=7.62Mbps size=765
+04:49:30 elapsed 4.75 h
+04:49:40 CELL 179/260: rule_fs rm1464 seed=109
+04:50:21   rule_fs       rm1464 s109 ep0: mit=0.00 loss=0.54 lossRX=0.56 rate=3.06Mbps size=1464
+04:51:05   rule_fs       rm1464 s109 ep1: mit=0.00 loss=0.43 lossRX=0.90 rate=7.62Mbps size=1464
+04:51:08 elapsed 4.78 h
+04:51:18 CELL 180/260: clf orig seed=109
+04:51:59   clf           orig   s109 ep0: mit=1.00 loss=0.07 lossRX=0.00 rate=3.06Mbps size=496
+04:52:44   clf           orig   s109 ep1: mit=1.00 loss=1.00 lossRX=0.78 rate=7.62Mbps size=765
+04:52:48 elapsed 4.81 h
+04:52:58 CELL 181/260: mt_dqn rm1464 seed=100
+04:53:39   mt_dqn        rm1464 s100 ep0: mit=0.00 loss=0.32 lossRX=0.35 rate=2.22Mbps size=1464
+04:54:14   mt_dqn        rm1464 s100 ep1: mit=0.98 loss=0.13 lossRX=0.35 rate=4.03Mbps size=1464
+04:54:18 elapsed 4.83 h
+04:54:28 CELL 182/260: ro_dqn orig seed=100
+04:55:09   ro_dqn        orig   s100 ep0: mit=1.00 loss=0.40 lossRX=0.30 rate=2.22Mbps size=880
+04:55:44   ro_dqn        orig   s100 ep1: mit=1.00 loss=0.36 lossRX=0.49 rate=4.03Mbps size=1008
+04:55:48 elapsed 4.86 h
+04:55:58 CELL 183/260: ro_ppo_grad rm1464 seed=100
+04:56:39   ro_ppo_grad   rm1464 s100 ep0: mit=0.00 loss=0.34 lossRX=0.35 rate=2.22Mbps size=1464
+04:57:15   ro_ppo_grad   rm1464 s100 ep1: mit=0.51 loss=0.26 lossRX=0.51 rate=4.03Mbps size=1464
+04:57:19 elapsed 4.88 h
+04:57:29 CELL 184/260: ro_dqn rm1464 seed=100
+04:58:13   ro_dqn        rm1464 s100 ep0: mit=1.00 loss=0.65 lossRX=0.32 rate=2.22Mbps size=1464
+04:58:49   ro_dqn        rm1464 s100 ep1: mit=1.00 loss=0.36 lossRX=0.45 rate=4.03Mbps size=1464
+04:58:52 elapsed 4.91 h
+04:59:02 CELL 185/260: mt_ppo_binary rm1464 seed=100
+04:59:43   mt_ppo_binary rm1464 s100 ep0: mit=0.00 loss=0.31 lossRX=0.35 rate=2.22Mbps size=1464
+05:00:23   mt_ppo_binary rm1464 s100 ep1: mit=0.00 loss=0.69 lossRX=0.84 rate=4.03Mbps size=1464
+05:00:27 elapsed 4.93 h
+05:00:37 CELL 186/260: ro_ppo_grad orig seed=100
+05:01:18   ro_ppo_grad   orig   s100 ep0: mit=0.00 loss=0.31 lossRX=0.35 rate=2.22Mbps size=880
+05:01:54   ro_ppo_grad   orig   s100 ep1: mit=0.52 loss=0.30 lossRX=0.54 rate=4.03Mbps size=1008
+05:01:58 elapsed 4.96 h
+05:02:08 CELL 187/260: mt_cppo rm1464 seed=100
+05:02:49   mt_cppo       rm1464 s100 ep0: mit=0.00 loss=0.30 lossRX=0.35 rate=2.22Mbps size=1464
+05:03:25   mt_cppo       rm1464 s100 ep1: mit=0.53 loss=0.26 lossRX=0.51 rate=4.03Mbps size=1464
+05:03:29 elapsed 4.99 h
+05:03:39 CELL 188/260: mt_ppo_grad rm1464 seed=100
+05:04:20   mt_ppo_grad   rm1464 s100 ep0: mit=0.00 loss=0.30 lossRX=0.35 rate=2.22Mbps size=1464
+05:04:56   mt_ppo_grad   rm1464 s100 ep1: mit=0.53 loss=0.26 lossRX=0.54 rate=4.03Mbps size=1464
+05:05:00 elapsed 5.01 h
+05:05:10 CELL 189/260: mt_ppo_binary rm1464 seed=101
+05:05:51   mt_ppo_binary rm1464 s101 ep0: mit=0.01 loss=0.11 lossRX=0.14 rate=1.33Mbps size=1464
+05:06:36   mt_ppo_binary rm1464 s101 ep1: mit=1.00 loss=0.77 lossRX=0.31 rate=10.00Mbps size=1464
+05:06:40 elapsed 5.04 h
+05:06:50 CELL 190/260: ro_ppo_grad orig seed=101
+05:07:32   ro_ppo_grad   orig   s101 ep0: mit=0.00 loss=0.10 lossRX=0.13 rate=1.33Mbps size=429
+05:08:17   ro_ppo_grad   orig   s101 ep1: mit=0.97 loss=1.00 lossRX=0.62 rate=10.00Mbps size=1247
+05:08:20 elapsed 5.07 h
+05:08:30 CELL 191/260: ro_dqn rm1464 seed=101
+05:09:12   ro_dqn        rm1464 s101 ep0: mit=0.01 loss=0.13 lossRX=0.14 rate=1.33Mbps size=1464
+05:09:49   ro_dqn        rm1464 s101 ep1: mit=1.00 loss=0.51 lossRX=0.19 rate=10.00Mbps size=1464
+05:09:53 elapsed 5.09 h
+05:10:03 CELL 192/260: mt_dqn rm1464 seed=101
+05:10:46   mt_dqn        rm1464 s101 ep0: mit=0.00 loss=0.40 lossRX=0.28 rate=1.33Mbps size=1464
+05:11:29   mt_dqn        rm1464 s101 ep1: mit=1.00 loss=0.88 lossRX=0.51 rate=10.00Mbps size=1464
+05:11:32 elapsed 5.12 h
+05:11:42 CELL 193/260: ro_ppo_grad rm1464 seed=101
+05:12:23   ro_ppo_grad   rm1464 s101 ep0: mit=0.01 loss=0.13 lossRX=0.13 rate=1.33Mbps size=1464
+05:13:09   ro_ppo_grad   rm1464 s101 ep1: mit=0.97 loss=0.91 lossRX=0.48 rate=10.00Mbps size=1464
+05:13:12 elapsed 5.15 h
+05:13:22 CELL 194/260: mt_ppo_grad rm1464 seed=101
+05:14:07   mt_ppo_grad   rm1464 s101 ep0: mit=0.00 loss=0.76 lossRX=0.76 rate=1.33Mbps size=1464
+05:14:52   mt_ppo_grad   rm1464 s101 ep1: mit=1.00 loss=1.00 lossRX=0.87 rate=10.00Mbps size=1464
+05:14:55 elapsed 5.18 h
+05:15:05 CELL 195/260: ro_dqn orig seed=101
+05:15:48   ro_dqn        orig   s101 ep0: mit=0.95 loss=0.58 lossRX=0.41 rate=1.33Mbps size=429
+05:16:25   ro_dqn        orig   s101 ep1: mit=1.00 loss=0.29 lossRX=0.33 rate=10.00Mbps size=1247
+05:16:28 elapsed 5.20 h
+05:16:38 CELL 196/260: mt_cppo rm1464 seed=101
+05:17:19   mt_cppo       rm1464 s101 ep0: mit=0.01 loss=0.11 lossRX=0.14 rate=1.33Mbps size=1464
+05:17:55   mt_cppo       rm1464 s101 ep1: mit=0.94 loss=0.40 lossRX=0.27 rate=10.00Mbps size=1464
+05:17:58 elapsed 5.23 h
+05:18:08 CELL 197/260: mt_cppo rm1464 seed=102
+05:18:50   mt_cppo       rm1464 s102 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.11Mbps size=1464
+05:19:32   mt_cppo       rm1464 s102 ep1: mit=0.73 loss=0.81 lossRX=0.80 rate=1.74Mbps size=1464
+05:19:36 elapsed 5.25 h
+05:19:46 CELL 198/260: mt_dqn rm1464 seed=102
+05:20:32   mt_dqn        rm1464 s102 ep0: mit=1.00 loss=0.65 lossRX=0.58 rate=3.11Mbps size=1464
+05:21:17   mt_dqn        rm1464 s102 ep1: mit=0.73 loss=1.00 lossRX=0.80 rate=1.74Mbps size=1464
+05:21:21 elapsed 5.28 h
+05:21:31 CELL 199/260: ro_ppo_grad orig seed=102
+05:22:11   ro_ppo_grad   orig   s102 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.11Mbps size=547
+05:22:47   ro_ppo_grad   orig   s102 ep1: mit=0.73 loss=0.01 lossRX=0.54 rate=1.74Mbps size=839
+05:22:50 elapsed 5.31 h
+05:23:00 CELL 200/260: mt_ppo_binary rm1464 seed=102
+05:23:42   mt_ppo_binary rm1464 s102 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.11Mbps size=1464
+05:24:24   mt_ppo_binary rm1464 s102 ep1: mit=0.73 loss=0.77 lossRX=0.64 rate=1.74Mbps size=1464
+05:24:28 elapsed 5.34 h
+05:24:38 CELL 201/260: ro_ppo_grad rm1464 seed=102
+05:25:20   ro_ppo_grad   rm1464 s102 ep0: mit=0.00 loss=0.56 lossRX=0.57 rate=3.11Mbps size=1464
+05:25:56   ro_ppo_grad   rm1464 s102 ep1: mit=0.74 loss=0.01 lossRX=0.52 rate=1.74Mbps size=1464
+05:25:59 elapsed 5.36 h
+05:26:09 CELL 202/260: ro_dqn orig seed=102
+05:26:50   ro_dqn        orig   s102 ep0: mit=1.00 loss=0.38 lossRX=0.16 rate=3.11Mbps size=547
+05:27:36   ro_dqn        orig   s102 ep1: mit=0.73 loss=0.94 lossRX=0.62 rate=1.74Mbps size=839
+05:27:39 elapsed 5.39 h
+05:27:49 CELL 203/260: ro_dqn rm1464 seed=102
+05:28:30   ro_dqn        rm1464 s102 ep0: mit=1.00 loss=0.39 lossRX=0.20 rate=3.11Mbps size=1464
+05:29:16   ro_dqn        rm1464 s102 ep1: mit=0.75 loss=0.92 lossRX=0.63 rate=1.74Mbps size=1464
+05:29:19 elapsed 5.42 h
+05:29:29 CELL 204/260: mt_ppo_grad rm1464 seed=102
+05:30:11   mt_ppo_grad   rm1464 s102 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.11Mbps size=1464
+05:30:53   mt_ppo_grad   rm1464 s102 ep1: mit=0.73 loss=0.77 lossRX=0.63 rate=1.74Mbps size=1464
+05:30:57 elapsed 5.44 h
+05:31:07 CELL 205/260: ro_dqn orig seed=103
+05:31:47   ro_dqn        orig   s103 ep0: mit=0.96 loss=0.40 lossRX=0.32 rate=2.00Mbps size=578
+05:32:32   ro_dqn        orig   s103 ep1: mit=1.00 loss=0.81 lossRX=0.54 rate=5.62Mbps size=494
+05:32:36 elapsed 5.47 h
+05:32:46 CELL 206/260: mt_cppo rm1464 seed=103
+05:33:27   mt_cppo       rm1464 s103 ep0: mit=0.00 loss=0.29 lossRX=0.30 rate=2.00Mbps size=1464
+05:34:03   mt_cppo       rm1464 s103 ep1: mit=0.58 loss=0.42 lossRX=0.61 rate=5.62Mbps size=1464
+05:34:07 elapsed 5.50 h
+05:34:17 CELL 207/260: mt_ppo_grad rm1464 seed=103
+05:34:58   mt_ppo_grad   rm1464 s103 ep0: mit=0.00 loss=0.29 lossRX=0.29 rate=2.00Mbps size=1464
+05:35:34   mt_ppo_grad   rm1464 s103 ep1: mit=0.58 loss=0.42 lossRX=0.60 rate=5.62Mbps size=1464
+05:35:38 elapsed 5.52 h
+05:35:48 CELL 208/260: mt_dqn rm1464 seed=103
+05:36:29   mt_dqn        rm1464 s103 ep0: mit=0.00 loss=0.29 lossRX=0.30 rate=2.00Mbps size=1464
+05:37:04   mt_dqn        rm1464 s103 ep1: mit=1.00 loss=0.09 lossRX=0.25 rate=5.62Mbps size=1464
+05:37:08 elapsed 5.55 h
+05:37:18 CELL 209/260: mt_ppo_binary rm1464 seed=103
+05:37:59   mt_ppo_binary rm1464 s103 ep0: mit=0.00 loss=0.28 lossRX=0.30 rate=2.00Mbps size=1464
+05:38:35   mt_ppo_binary rm1464 s103 ep1: mit=0.58 loss=0.43 lossRX=0.63 rate=5.62Mbps size=1464
+05:38:39 elapsed 5.57 h
+05:38:49 CELL 210/260: ro_ppo_grad orig seed=103
+05:39:31   ro_ppo_grad   orig   s103 ep0: mit=0.00 loss=0.26 lossRX=0.30 rate=2.00Mbps size=578
+05:40:07   ro_ppo_grad   orig   s103 ep1: mit=0.58 loss=0.43 lossRX=0.62 rate=5.62Mbps size=494
+05:40:10 elapsed 5.60 h
+05:40:20 CELL 211/260: ro_dqn rm1464 seed=103
+05:41:02   ro_dqn        rm1464 s103 ep0: mit=0.97 loss=0.59 lossRX=0.33 rate=2.00Mbps size=1464
+05:41:48   ro_dqn        rm1464 s103 ep1: mit=1.00 loss=0.82 lossRX=0.57 rate=5.62Mbps size=1464
+05:41:51 elapsed 5.62 h
+05:42:01 CELL 212/260: ro_ppo_grad rm1464 seed=103
+05:42:43   ro_ppo_grad   rm1464 s103 ep0: mit=0.00 loss=0.26 lossRX=0.30 rate=2.00Mbps size=1464
+05:43:21   ro_ppo_grad   rm1464 s103 ep1: mit=0.58 loss=0.42 lossRX=0.62 rate=5.62Mbps size=1464
+05:43:24 elapsed 5.65 h
+05:43:34 CELL 213/260: mt_ppo_grad rm1464 seed=104
+05:44:15   mt_ppo_grad   rm1464 s104 ep0: mit=0.00 loss=0.57 lossRX=0.58 rate=3.14Mbps size=1464
+05:44:51   mt_ppo_grad   rm1464 s104 ep1: mit=1.00 loss=0.09 lossRX=0.25 rate=10.00Mbps size=1464
+05:44:55 elapsed 5.68 h
+05:45:05 CELL 214/260: ro_ppo_grad rm1464 seed=104
+05:45:47   ro_ppo_grad   rm1464 s104 ep0: mit=0.00 loss=0.55 lossRX=0.57 rate=3.14Mbps size=1464
+05:46:22   ro_ppo_grad   rm1464 s104 ep1: mit=1.00 loss=0.10 lossRX=0.33 rate=10.00Mbps size=1464
+05:46:26 elapsed 5.70 h
+05:46:36 CELL 215/260: ro_dqn orig seed=104
+05:47:16   ro_dqn        orig   s104 ep0: mit=1.00 loss=0.04 lossRX=0.04 rate=3.14Mbps size=405
+05:48:01   ro_dqn        orig   s104 ep1: mit=0.97 loss=1.00 lossRX=0.60 rate=10.00Mbps size=885
+05:48:05 elapsed 5.73 h
+05:48:15 CELL 216/260: mt_cppo rm1464 seed=104
+05:48:56   mt_cppo       rm1464 s104 ep0: mit=0.00 loss=0.56 lossRX=0.58 rate=3.14Mbps size=1464
+05:49:31   mt_cppo       rm1464 s104 ep1: mit=0.97 loss=0.50 lossRX=0.53 rate=10.00Mbps size=1464
+05:49:35 elapsed 5.75 h
+05:49:45 CELL 217/260: ro_dqn rm1464 seed=104
+05:50:25   ro_dqn        rm1464 s104 ep0: mit=1.00 loss=0.06 lossRX=0.04 rate=3.14Mbps size=1464
+05:51:08   ro_dqn        rm1464 s104 ep1: mit=0.97 loss=1.00 lossRX=0.58 rate=10.00Mbps size=1464
+05:51:12 elapsed 5.78 h
+05:51:22 CELL 218/260: mt_ppo_binary rm1464 seed=104
+05:52:03   mt_ppo_binary rm1464 s104 ep0: mit=0.00 loss=0.56 lossRX=0.57 rate=3.14Mbps size=1464
+05:52:40   mt_ppo_binary rm1464 s104 ep1: mit=1.00 loss=0.14 lossRX=0.20 rate=10.00Mbps size=1464
+05:52:43 elapsed 5.81 h
+05:52:53 CELL 219/260: ro_ppo_grad orig seed=104
+05:53:34   ro_ppo_grad   orig   s104 ep0: mit=0.00 loss=0.55 lossRX=0.58 rate=3.14Mbps size=405
+05:54:10   ro_ppo_grad   orig   s104 ep1: mit=1.00 loss=0.10 lossRX=0.32 rate=10.00Mbps size=885
+05:54:13 elapsed 5.83 h
+05:54:23 CELL 220/260: mt_dqn rm1464 seed=104
+05:55:05   mt_dqn        rm1464 s104 ep0: mit=0.00 loss=0.56 lossRX=0.58 rate=3.14Mbps size=1464
+05:55:41   mt_dqn        rm1464 s104 ep1: mit=1.00 loss=0.57 lossRX=0.56 rate=10.00Mbps size=1464
+05:55:44 elapsed 5.86 h
+05:55:54 CELL 221/260: ro_ppo_grad orig seed=105
+05:56:35   ro_ppo_grad   orig   s105 ep0: mit=0.00 loss=0.62 lossRX=0.63 rate=3.41Mbps size=712
+05:57:11   ro_ppo_grad   orig   s105 ep1: mit=0.96 loss=0.01 lossRX=0.33 rate=3.24Mbps size=1268
+05:57:14 elapsed 5.88 h
+05:57:24 CELL 222/260: mt_ppo_binary rm1464 seed=105
+05:58:05   mt_ppo_binary rm1464 s105 ep0: mit=0.00 loss=0.62 lossRX=0.64 rate=3.41Mbps size=1464
+05:58:45   mt_ppo_binary rm1464 s105 ep1: mit=0.00 loss=0.98 lossRX=0.82 rate=3.24Mbps size=1464
+05:58:48 elapsed 5.91 h
+05:58:58 CELL 223/260: mt_cppo rm1464 seed=105
+05:59:39   mt_cppo       rm1464 s105 ep0: mit=0.00 loss=0.62 lossRX=0.64 rate=3.41Mbps size=1464
+06:00:15   mt_cppo       rm1464 s105 ep1: mit=1.00 loss=0.01 lossRX=0.34 rate=3.24Mbps size=1464
+06:00:18 elapsed 5.93 h
+06:00:28 CELL 224/260: mt_ppo_grad rm1464 seed=105
+06:01:10   mt_ppo_grad   rm1464 s105 ep0: mit=0.00 loss=0.62 lossRX=0.64 rate=3.41Mbps size=1464
+06:01:46   mt_ppo_grad   rm1464 s105 ep1: mit=1.00 loss=0.01 lossRX=0.32 rate=3.24Mbps size=1464
+06:01:49 elapsed 5.96 h
+06:01:59 CELL 225/260: ro_ppo_grad rm1464 seed=105
+06:02:41   ro_ppo_grad   rm1464 s105 ep0: mit=0.00 loss=0.62 lossRX=0.64 rate=3.41Mbps size=1464
+06:03:16   ro_ppo_grad   rm1464 s105 ep1: mit=0.96 loss=0.01 lossRX=0.33 rate=3.24Mbps size=1464
+06:03:20 elapsed 5.98 h
+06:03:30 CELL 226/260: mt_dqn rm1464 seed=105
+06:04:11   mt_dqn        rm1464 s105 ep0: mit=0.57 loss=0.22 lossRX=0.23 rate=3.41Mbps size=1464
+06:04:48   mt_dqn        rm1464 s105 ep1: mit=1.00 loss=0.01 lossRX=0.13 rate=3.24Mbps size=1464
+06:04:52 elapsed 6.01 h
+06:05:02 CELL 227/260: ro_dqn orig seed=105
+06:05:42   ro_dqn        orig   s105 ep0: mit=1.00 loss=0.01 lossRX=0.02 rate=3.41Mbps size=712
+06:06:18   ro_dqn        orig   s105 ep1: mit=1.00 loss=0.22 lossRX=0.11 rate=3.24Mbps size=1268
+06:06:22 elapsed 6.03 h
+06:06:32 CELL 228/260: ro_dqn rm1464 seed=105
+06:07:12   ro_dqn        rm1464 s105 ep0: mit=1.00 loss=0.01 lossRX=0.03 rate=3.41Mbps size=1464
+06:07:48   ro_dqn        rm1464 s105 ep1: mit=1.00 loss=0.48 lossRX=0.20 rate=3.24Mbps size=1464
+06:07:52 elapsed 6.06 h
+06:08:02 CELL 229/260: mt_ppo_grad rm1464 seed=106
+06:08:43   mt_ppo_grad   rm1464 s106 ep0: mit=0.00 loss=0.38 lossRX=0.41 rate=1.61Mbps size=1464
+06:09:26   mt_ppo_grad   rm1464 s106 ep1: mit=1.00 loss=0.44 lossRX=0.70 rate=10.00Mbps size=1464
+06:09:29 elapsed 6.09 h
+06:09:39 CELL 230/260: mt_ppo_binary rm1464 seed=106
+06:10:21   mt_ppo_binary rm1464 s106 ep0: mit=0.00 loss=0.22 lossRX=0.20 rate=1.61Mbps size=1464
+06:10:57   mt_ppo_binary rm1464 s106 ep1: mit=1.00 loss=0.08 lossRX=0.23 rate=10.00Mbps size=1464
+06:11:01 elapsed 6.11 h
+06:11:11 CELL 231/260: ro_ppo_grad orig seed=106
+06:11:52   ro_ppo_grad   orig   s106 ep0: mit=0.00 loss=0.14 lossRX=0.20 rate=1.61Mbps size=514
+06:12:28   ro_ppo_grad   orig   s106 ep1: mit=0.97 loss=0.10 lossRX=0.51 rate=10.00Mbps size=1124
+06:12:31 elapsed 6.14 h
+06:12:41 CELL 232/260: mt_cppo rm1464 seed=106
+06:13:22   mt_cppo       rm1464 s106 ep0: mit=0.00 loss=0.17 lossRX=0.20 rate=1.61Mbps size=1464
+06:13:58   mt_cppo       rm1464 s106 ep1: mit=0.94 loss=0.14 lossRX=0.51 rate=10.00Mbps size=1464
+06:14:01 elapsed 6.16 h
+06:14:11 CELL 233/260: ro_dqn rm1464 seed=106
+06:14:53   ro_dqn        rm1464 s106 ep0: mit=0.00 loss=0.14 lossRX=0.20 rate=1.61Mbps size=1464
+06:15:29   ro_dqn        rm1464 s106 ep1: mit=1.00 loss=0.10 lossRX=0.41 rate=10.00Mbps size=1464
+06:15:33 elapsed 6.19 h
+06:15:43 CELL 234/260: ro_dqn orig seed=106
+06:16:25   ro_dqn        orig   s106 ep0: mit=0.90 loss=0.37 lossRX=0.25 rate=1.61Mbps size=514
+06:17:00   ro_dqn        orig   s106 ep1: mit=1.00 loss=0.11 lossRX=0.46 rate=10.00Mbps size=1124
+06:17:04 elapsed 6.21 h
+06:17:14 CELL 235/260: mt_dqn rm1464 seed=106
+06:17:58   mt_dqn        rm1464 s106 ep0: mit=0.00 loss=0.59 lossRX=0.38 rate=1.61Mbps size=1464
+06:18:34   mt_dqn        rm1464 s106 ep1: mit=1.00 loss=0.08 lossRX=0.41 rate=10.00Mbps size=1464
+06:18:38 elapsed 6.24 h
+06:18:48 CELL 236/260: ro_ppo_grad rm1464 seed=106
+06:19:29   ro_ppo_grad   rm1464 s106 ep0: mit=0.00 loss=0.21 lossRX=0.20 rate=1.61Mbps size=1464
+06:20:04   ro_ppo_grad   rm1464 s106 ep1: mit=0.97 loss=0.09 lossRX=0.49 rate=10.00Mbps size=1464
+06:20:08 elapsed 6.26 h
+06:20:18 CELL 237/260: mt_ppo_grad rm1464 seed=107
+06:20:59   mt_ppo_grad   rm1464 s107 ep0: mit=1.00 loss=0.09 lossRX=0.00 rate=5.85Mbps size=1464
+06:21:35   mt_ppo_grad   rm1464 s107 ep1: mit=0.65 loss=0.45 lossRX=0.50 rate=5.29Mbps size=1464
+06:21:39 elapsed 6.29 h
+06:21:49 CELL 238/260: mt_dqn rm1464 seed=107
+06:22:30   mt_dqn        rm1464 s107 ep0: mit=1.00 loss=0.25 lossRX=0.08 rate=5.85Mbps size=1464
+06:23:16   mt_dqn        rm1464 s107 ep1: mit=1.00 loss=1.00 lossRX=0.79 rate=5.29Mbps size=1464
+06:23:19 elapsed 6.32 h
+06:23:29 CELL 239/260: mt_ppo_binary rm1464 seed=107
+06:24:16   mt_ppo_binary rm1464 s107 ep0: mit=1.00 loss=0.67 lossRX=0.33 rate=5.85Mbps size=1464
+06:24:52   mt_ppo_binary rm1464 s107 ep1: mit=0.65 loss=0.45 lossRX=0.64 rate=5.29Mbps size=1464
+06:24:55 elapsed 6.34 h
+06:25:05 CELL 240/260: ro_dqn rm1464 seed=107
+06:25:47   ro_dqn        rm1464 s107 ep0: mit=1.00 loss=0.27 lossRX=0.19 rate=5.85Mbps size=1464
+06:26:23   ro_dqn        rm1464 s107 ep1: mit=0.71 loss=0.50 lossRX=0.50 rate=5.29Mbps size=1464
+06:26:27 elapsed 6.37 h
+06:26:37 CELL 241/260: ro_ppo_grad rm1464 seed=107
+06:27:17   ro_ppo_grad   rm1464 s107 ep0: mit=1.00 loss=0.14 lossRX=0.08 rate=5.85Mbps size=1464
+06:27:52   ro_ppo_grad   rm1464 s107 ep1: mit=1.00 loss=0.53 lossRX=0.52 rate=5.29Mbps size=1464
+06:27:56 elapsed 6.39 h
+06:28:06 CELL 242/260: ro_ppo_grad orig seed=107
+06:28:48   ro_ppo_grad   orig   s107 ep0: mit=1.00 loss=0.42 lossRX=0.28 rate=5.85Mbps size=860
+06:29:23   ro_ppo_grad   orig   s107 ep1: mit=1.00 loss=0.48 lossRX=0.63 rate=5.29Mbps size=961
+06:29:27 elapsed 6.42 h
+06:29:37 CELL 243/260: ro_dqn orig seed=107
+06:30:18   ro_dqn        orig   s107 ep0: mit=1.00 loss=0.26 lossRX=0.20 rate=5.85Mbps size=860
+06:30:54   ro_dqn        orig   s107 ep1: mit=0.73 loss=0.54 lossRX=0.58 rate=5.29Mbps size=961
+06:30:58 elapsed 6.44 h
+06:31:08 CELL 244/260: mt_cppo rm1464 seed=107
+06:31:48   mt_cppo       rm1464 s107 ep0: mit=1.00 loss=0.48 lossRX=0.49 rate=5.85Mbps size=1464
+06:32:33   mt_cppo       rm1464 s107 ep1: mit=1.00 loss=1.00 lossRX=0.50 rate=5.29Mbps size=1464
+06:32:37 elapsed 6.47 h
+06:32:47 CELL 245/260: ro_dqn orig seed=108
+06:33:37   ro_dqn        orig   s108 ep0: mit=1.00 loss=1.00 lossRX=1.00 rate=10.00Mbps size=803
+06:34:22   ro_dqn        orig   s108 ep1: mit=0.99 loss=1.00 lossRX=nan rate=2.91Mbps size=1238
+06:34:26 elapsed 6.50 h
+06:34:36 CELL 246/260: ro_ppo_grad orig seed=108
+06:35:16   ro_ppo_grad   orig   s108 ep0: mit=1.00 loss=0.10 lossRX=0.00 rate=10.00Mbps size=803
+06:35:52   ro_ppo_grad   orig   s108 ep1: mit=0.77 loss=0.48 lossRX=nan rate=2.91Mbps size=1238
+06:35:56 elapsed 6.53 h
+06:36:06 CELL 247/260: mt_ppo_binary rm1464 seed=108
+06:36:56   mt_ppo_binary rm1464 s108 ep0: mit=1.00 loss=0.77 lossRX=0.50 rate=10.00Mbps size=1464
+06:37:41   mt_ppo_binary rm1464 s108 ep1: mit=0.77 loss=1.00 lossRX=nan rate=2.91Mbps size=1464
+06:37:44 elapsed 6.56 h
+06:37:54 CELL 248/260: ro_ppo_grad rm1464 seed=108
+06:38:35   ro_ppo_grad   rm1464 s108 ep0: mit=1.00 loss=0.18 lossRX=0.09 rate=10.00Mbps size=1464
+06:39:11   ro_ppo_grad   rm1464 s108 ep1: mit=0.77 loss=0.53 lossRX=nan rate=2.91Mbps size=1464
+06:39:14 elapsed 6.58 h
+06:39:24 CELL 249/260: mt_cppo rm1464 seed=108
+06:40:14   mt_cppo       rm1464 s108 ep0: mit=1.00 loss=0.77 lossRX=0.50 rate=10.00Mbps size=1464
+06:40:59   mt_cppo       rm1464 s108 ep1: mit=0.77 loss=1.00 lossRX=1.00 rate=2.91Mbps size=1464
+06:41:03 elapsed 6.61 h
+06:41:13 CELL 250/260: mt_dqn rm1464 seed=108
+06:42:02   mt_dqn        rm1464 s108 ep0: mit=1.00 loss=0.76 lossRX=0.55 rate=10.00Mbps size=1464
+06:42:47   mt_dqn        rm1464 s108 ep1: mit=0.69 loss=1.00 lossRX=nan rate=2.91Mbps size=1464
+06:42:51 elapsed 6.64 h
+06:43:01 CELL 251/260: ro_dqn rm1464 seed=108
+06:43:51   ro_dqn        rm1464 s108 ep0: mit=1.00 loss=0.82 lossRX=0.55 rate=10.00Mbps size=1464
+06:44:36   ro_dqn        rm1464 s108 ep1: mit=0.99 loss=1.00 lossRX=nan rate=2.91Mbps size=1464
+06:44:40 elapsed 6.67 h
+06:44:50 CELL 252/260: mt_ppo_grad rm1464 seed=108
+06:45:30   mt_ppo_grad   rm1464 s108 ep0: mit=1.00 loss=0.47 lossRX=0.50 rate=10.00Mbps size=1464
+06:46:15   mt_ppo_grad   rm1464 s108 ep1: mit=0.77 loss=1.00 lossRX=0.50 rate=2.91Mbps size=1464
+06:46:19 elapsed 6.70 h
+06:46:29 CELL 253/260: ro_ppo_grad orig seed=109
+06:47:09   ro_ppo_grad   orig   s109 ep0: mit=0.00 loss=0.53 lossRX=0.55 rate=3.06Mbps size=496
+06:47:45   ro_ppo_grad   orig   s109 ep1: mit=1.00 loss=0.08 lossRX=0.57 rate=7.62Mbps size=765
+06:47:48 elapsed 6.72 h
+06:47:58 CELL 254/260: mt_ppo_grad rm1464 seed=109
+06:48:40   mt_ppo_grad   rm1464 s109 ep0: mit=0.00 loss=0.55 lossRX=0.55 rate=3.06Mbps size=1464
+06:49:16   mt_ppo_grad   rm1464 s109 ep1: mit=1.00 loss=0.09 lossRX=0.36 rate=7.62Mbps size=1464
+06:49:19 elapsed 6.75 h
+06:49:29 CELL 255/260: ro_ppo_grad rm1464 seed=109
+06:50:10   ro_ppo_grad   rm1464 s109 ep0: mit=0.00 loss=0.53 lossRX=0.55 rate=3.06Mbps size=1464
+06:50:46   ro_ppo_grad   rm1464 s109 ep1: mit=1.00 loss=0.06 lossRX=0.54 rate=7.62Mbps size=1464
+06:50:49 elapsed 6.77 h
+06:50:59 CELL 256/260: mt_dqn rm1464 seed=109
+06:51:41   mt_dqn        rm1464 s109 ep0: mit=0.00 loss=0.54 lossRX=0.55 rate=3.06Mbps size=1464
+06:52:17   mt_dqn        rm1464 s109 ep1: mit=0.77 loss=0.44 lossRX=0.73 rate=7.62Mbps size=1464
+06:52:20 elapsed 6.80 h
+06:52:30 CELL 257/260: ro_dqn rm1464 seed=109
+06:53:13   ro_dqn        rm1464 s109 ep0: mit=0.69 loss=0.35 lossRX=0.34 rate=3.06Mbps size=1464
+06:53:48   ro_dqn        rm1464 s109 ep1: mit=0.97 loss=0.07 lossRX=0.52 rate=7.62Mbps size=1464
+06:53:52 elapsed 6.83 h
+06:54:02 CELL 258/260: mt_cppo rm1464 seed=109
+06:54:43   mt_cppo       rm1464 s109 ep0: mit=0.00 loss=0.53 lossRX=0.56 rate=3.06Mbps size=1464
+06:55:19   mt_cppo       rm1464 s109 ep1: mit=0.97 loss=0.44 lossRX=0.73 rate=7.62Mbps size=1464
+06:55:22 elapsed 6.85 h
+06:55:32 CELL 259/260: mt_ppo_binary rm1464 seed=109
+06:56:13   mt_ppo_binary rm1464 s109 ep0: mit=0.00 loss=0.52 lossRX=0.55 rate=3.06Mbps size=1464
+06:56:55   mt_ppo_binary rm1464 s109 ep1: mit=1.00 loss=0.58 lossRX=0.45 rate=7.62Mbps size=1464
+06:56:59 elapsed 6.88 h
+06:57:09 CELL 260/260: ro_dqn orig seed=109
+06:57:50   ro_dqn        orig   s109 ep0: mit=0.00 loss=0.53 lossRX=0.55 rate=3.06Mbps size=496
+06:58:25   ro_dqn        orig   s109 ep1: mit=0.97 loss=0.44 lossRX=0.78 rate=7.62Mbps size=765
+06:58:29 elapsed 6.90 h

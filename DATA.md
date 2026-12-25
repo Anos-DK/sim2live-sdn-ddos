@@ -39,3 +39,9 @@ Same columns without live-only measurements (`rtt_ms`, `ping_loss` are `NaN`). `
 | `table8_sim_stress.csv`, `table9_live_atk1464.csv`, `table10_live_mixed.csv` | Frame-size stress tests | Tables 8 to 10 |
 
 Interval convention: mean ± half-width of the 95% t-interval over seeds (t = 2.776 for 5 seeds, 4.303 for 3 seeds).
+
+## Confirmatory Run Outputs (`final_run/` and `final_out/`)
+- `final_cfg.json` & `clf.npz`: Confirmatory episode configurations (seeds 100–109) and pre-trained supervised detector weights.
+- `final_run/episodes.csv` & `final_run/trace.csv`: Per-episode metrics (including iperf3 receiver-side goodput) and per-decision action traces.
+- `final_out/tableA_means.csv` & `final_out/tableB_paired.csv`: Aggregated means and paired differences corresponding to Tables 9 and 10 in the manuscript.
+- `final_out/tableC_frame_size_effect.csv` & `final_out/tableD_time_to_quarantine.csv`: Frame-size sensitivity and time-to-first-quarantine statistics reported in Section 5.6.
