@@ -2,7 +2,7 @@
 
 Code, raw results and analysis scripts for the paper
 
-> **Sim-to-live reinforcement learning for DDoS mitigation in software-defined networks: when do learned policies beat fixed thresholds, and do they exploit a packet-size shortcut?**
+> **Reinforcement learning versus fixed thresholds for DDoS mitigation in software-defined networks: a sim-to-live study and a packet-size shortcut**
 > Muzaddid Al Fishani, Tahsin Tasnim Talha. Department of Electronics and Communication Engineering, Hajee Mohammad Danesh Science and Technology University, Dinajpur, Bangladesh.
 
 An agent chooses one of four actions for every host of an emulated SDN (allow, cap at 4 Mbps, cap at 1 Mbps, quarantine). We compare DQN, binary PPO, graduated PPO and a Lagrangian-constrained PPO (C-PPO) with two fixed-threshold baselines (2.5 and 5 Mbps), using benign goodput loss and attack mitigation measured from switch counters on a Mininet / Open vSwitch testbed. Policies are trained in a fluid-model simulator calibrated to the testbed and evaluated frozen on the live testbed. A stress test shows that the full-telemetry policies exploited the frame size of the attack traffic (a packet-size shortcut).
@@ -26,7 +26,7 @@ An agent chooses one of four actions for every host of an emulated SDN (allow, c
 | `analyze_stress.py` | Tables 8, 9 and 10: frame-size stress tests (writes `paper_out/`) |
 | `stress_test.py` | Frame-size stress test in simulation (no testbed, no PyTorch needed) |
 | `plot_results.py` | Quick plots for a `results/`-style folder |
-| `figures/` | Fig. 1 (PDF and PNG) and the images of Figs. 2 to 5 as used in the manuscript |
+| `figures/` | Fig. 1 (PDF) and the images of Figs. 2 to 5 as used in the manuscript |
 | `legacy/` | Early prototypes (`run_experiments.py`, `train_cppo.py`, `diag.py`), superseded by the scripts above |
 | `logs/` | Console logs of the main runs and the output of `analyze_all.py` |
 | `paper_out/` | Generated tables (`.csv`, `.md`) and figures |
@@ -123,14 +123,16 @@ sudo env ATK_SIZE_MODE=fixed1464 nice -n 10 ./venv/bin/python live_eval.py --src
 
 Code and data are released under the MIT License (see `LICENSE`).
 
-## Confirmatory Run (10 Fresh Seeds, Rate-Matched)
-To reproduce the 10-seed confirmatory evaluation in Section 5.6 (Tables 9–10 and Fig. 6):
-1. Prepare configurations and reference detectors: `python3 final_prep.py`
-2. Run live confirmatory evaluation: `sudo python3 final_run.py`
-3. Generate summary tables: `python3 final_analyze.py`
+## Confirmatory run (10 fresh seeds, rate-matched)
 
-## Confirmatory Run (10 Fresh Seeds, Rate-Matched)
-To reproduce the 10-seed confirmatory evaluation in Section 5.6 (Tables 9–10 and Fig. 6):
-1. Prepare configurations and reference detectors: `python3 final_prep.py`
-2. Run live confirmatory evaluation: `sudo python3 final_run.py`
-3. Generate summary tables: `python3 final_analyze.py`
+1. `python3 final_prep.py`
+2. `sudo ./venv/bin/python final_run.py run` (controller running)
+3. `python3 final_analyze.py`
+
+## Live-tuned threshold baselines
+
+With the controller running: `sudo ./venv/bin/python tune_threshold.py tune`, then `final`, then `report`. Results are in `tuned_run/`.
+
+## Figures
+
+`python3 make_figures.py` rebuilds Figs. 2 to 6 at 600 dpi.

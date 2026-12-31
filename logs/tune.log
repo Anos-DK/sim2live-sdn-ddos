@@ -1,0 +1,496 @@
+10:45:53 CELL 1/120: fix_8.0 orig seed=200
+10:46:34   fix_8.0       orig   s200 ep0: mit=0.00 loss=0.89 lossRX=0.92 rate=4.65Mbps size=444
+10:47:14   fix_8.0       orig   s200 ep1: mit=1.00 loss=0.61 lossRX=0.59 rate=10.00Mbps size=1120
+10:47:18 elapsed 0.02 h
+10:47:28 CELL 2/120: fix_7.0 orig seed=200
+10:48:09   fix_7.0       orig   s200 ep0: mit=0.00 loss=0.90 lossRX=0.92 rate=4.65Mbps size=444
+10:48:48   fix_7.0       orig   s200 ep1: mit=1.00 loss=0.79 lossRX=0.63 rate=10.00Mbps size=1120
+10:48:52 elapsed 0.05 h
+10:49:02 CELL 3/120: ad_2.0_0.3 orig seed=200
+10:49:42   ad_2.0_0.3    orig   s200 ep0: mit=0.70 loss=0.27 lossRX=0.17 rate=4.65Mbps size=444
+10:50:18   ad_2.0_0.3    orig   s200 ep1: mit=1.00 loss=0.19 lossRX=0.35 rate=10.00Mbps size=1120
+10:50:22 elapsed 0.07 h
+10:50:32 CELL 4/120: fix_3.0 orig seed=200
+10:51:17   fix_3.0       orig   s200 ep0: mit=1.00 loss=0.94 lossRX=0.45 rate=4.65Mbps size=444
+10:51:57   fix_3.0       orig   s200 ep1: mit=1.00 loss=0.93 lossRX=0.72 rate=10.00Mbps size=1120
+10:52:01 elapsed 0.10 h
+10:52:11 CELL 5/120: ad_3.0_0.3 orig seed=200
+10:52:55   ad_3.0_0.3    orig   s200 ep0: mit=0.75 loss=0.87 lossRX=0.44 rate=4.65Mbps size=444
+10:53:31   ad_3.0_0.3    orig   s200 ep1: mit=0.95 loss=0.39 lossRX=0.49 rate=10.00Mbps size=1120
+10:53:34 elapsed 0.13 h
+10:53:44 CELL 6/120: fix_6.0 orig seed=200
+10:54:25   fix_6.0       orig   s200 ep0: mit=0.00 loss=0.90 lossRX=0.92 rate=4.65Mbps size=444
+10:55:04   fix_6.0       orig   s200 ep1: mit=1.00 loss=0.80 lossRX=0.63 rate=10.00Mbps size=1120
+10:55:08 elapsed 0.15 h
+10:55:18 CELL 7/120: ad_2.0_0.4 orig seed=200
+10:55:59   ad_2.0_0.4    orig   s200 ep0: mit=0.35 loss=0.52 lossRX=0.53 rate=4.65Mbps size=444
+10:56:37   ad_2.0_0.4    orig   s200 ep1: mit=0.50 loss=0.50 lossRX=0.74 rate=10.00Mbps size=1120
+10:56:41 elapsed 0.18 h
+10:56:51 CELL 8/120: fix_5.0 orig seed=200
+10:57:31   fix_5.0       orig   s200 ep0: mit=0.00 loss=0.89 lossRX=0.92 rate=4.65Mbps size=444
+10:58:11   fix_5.0       orig   s200 ep1: mit=1.00 loss=0.79 lossRX=0.62 rate=10.00Mbps size=1120
+10:58:14 elapsed 0.21 h
+10:58:24 CELL 9/120: fix_3.5 orig seed=200
+10:59:10   fix_3.5       orig   s200 ep0: mit=1.00 loss=0.95 lossRX=0.46 rate=4.65Mbps size=444
+10:59:49   fix_3.5       orig   s200 ep1: mit=1.00 loss=0.95 lossRX=0.73 rate=10.00Mbps size=1120
+10:59:53 elapsed 0.23 h
+11:00:03 CELL 10/120: ad_3.0_0.4 orig seed=200
+11:00:44   ad_3.0_0.4    orig   s200 ep0: mit=0.35 loss=0.55 lossRX=0.52 rate=4.65Mbps size=444
+11:01:22   ad_3.0_0.4    orig   s200 ep1: mit=0.50 loss=0.52 lossRX=0.73 rate=10.00Mbps size=1120
+11:01:25 elapsed 0.26 h
+11:01:35 CELL 11/120: fix_4.0 orig seed=200
+11:02:21   fix_4.0       orig   s200 ep0: mit=1.00 loss=0.94 lossRX=0.47 rate=4.65Mbps size=444
+11:03:00   fix_4.0       orig   s200 ep1: mit=1.00 loss=1.00 lossRX=0.76 rate=10.00Mbps size=1120
+11:03:04 elapsed 0.29 h
+11:03:14 CELL 12/120: fix_2.5 orig seed=200
+11:03:59   fix_2.5       orig   s200 ep0: mit=1.00 loss=0.97 lossRX=0.47 rate=4.65Mbps size=444
+11:04:39   fix_2.5       orig   s200 ep1: mit=1.00 loss=1.00 lossRX=0.72 rate=10.00Mbps size=1120
+11:04:42 elapsed 0.31 h
+11:04:52 CELL 13/120: ad_2.0_0.3 orig seed=201
+11:05:37   ad_2.0_0.3    orig   s201 ep0: mit=0.00 loss=0.95 lossRX=0.60 rate=1.87Mbps size=807
+11:06:16   ad_2.0_0.3    orig   s201 ep1: mit=0.63 loss=0.48 lossRX=0.70 rate=4.47Mbps size=419
+11:06:19 elapsed 0.34 h
+11:06:29 CELL 14/120: fix_8.0 orig seed=201
+11:07:10   fix_8.0       orig   s201 ep0: mit=0.00 loss=0.24 lossRX=0.26 rate=1.87Mbps size=807
+11:07:49   fix_8.0       orig   s201 ep1: mit=0.00 loss=0.47 lossRX=0.97 rate=4.47Mbps size=419
+11:07:52 elapsed 0.37 h
+11:08:02 CELL 15/120: ad_3.0_0.4 orig seed=201
+11:08:43   ad_3.0_0.4    orig   s201 ep0: mit=0.00 loss=0.23 lossRX=0.27 rate=1.87Mbps size=807
+11:09:25   ad_3.0_0.4    orig   s201 ep1: mit=0.00 loss=0.46 lossRX=0.97 rate=4.47Mbps size=419
+11:09:28 elapsed 0.39 h
+11:09:38 CELL 16/120: ad_2.0_0.4 orig seed=201
+11:10:19   ad_2.0_0.4    orig   s201 ep0: mit=0.00 loss=0.22 lossRX=0.27 rate=1.87Mbps size=807
+11:10:58   ad_2.0_0.4    orig   s201 ep1: mit=0.00 loss=0.47 lossRX=0.98 rate=4.47Mbps size=419
+11:11:01 elapsed 0.42 h
+11:11:11 CELL 17/120: fix_4.0 orig seed=201
+11:11:54   fix_4.0       orig   s201 ep0: mit=0.00 loss=0.35 lossRX=0.33 rate=1.87Mbps size=807
+11:12:35   fix_4.0       orig   s201 ep1: mit=1.00 loss=0.67 lossRX=0.57 rate=4.47Mbps size=419
+11:12:39 elapsed 0.45 h
+11:12:49 CELL 18/120: ad_3.0_0.3 orig seed=201
+11:13:34   ad_3.0_0.3    orig   s201 ep0: mit=0.00 loss=0.96 lossRX=0.62 rate=1.87Mbps size=807
+11:14:12   ad_3.0_0.3    orig   s201 ep1: mit=0.52 loss=0.32 lossRX=0.68 rate=4.47Mbps size=419
+11:14:16 elapsed 0.47 h
+11:14:26 CELL 19/120: fix_3.5 orig seed=201
+11:15:13   fix_3.5       orig   s201 ep0: mit=0.00 loss=0.85 lossRX=0.52 rate=1.87Mbps size=807
+11:15:53   fix_3.5       orig   s201 ep1: mit=1.00 loss=0.64 lossRX=0.70 rate=4.47Mbps size=419
+11:15:57 elapsed 0.50 h
+11:16:07 CELL 20/120: fix_5.0 orig seed=201
+11:16:48   fix_5.0       orig   s201 ep0: mit=0.00 loss=0.28 lossRX=0.26 rate=1.87Mbps size=807
+11:17:29   fix_5.0       orig   s201 ep1: mit=0.00 loss=0.47 lossRX=0.98 rate=4.47Mbps size=419
+11:17:32 elapsed 0.53 h
+11:17:42 CELL 21/120: fix_2.5 orig seed=201
+11:18:28   fix_2.5       orig   s201 ep0: mit=0.00 loss=0.97 lossRX=0.67 rate=1.87Mbps size=807
+11:19:09   fix_2.5       orig   s201 ep1: mit=1.00 loss=0.73 lossRX=0.74 rate=4.47Mbps size=419
+11:19:13 elapsed 0.56 h
+11:19:23 CELL 22/120: fix_7.0 orig seed=201
+11:20:04   fix_7.0       orig   s201 ep0: mit=0.00 loss=0.25 lossRX=0.26 rate=1.87Mbps size=807
+11:20:45   fix_7.0       orig   s201 ep1: mit=0.00 loss=0.47 lossRX=0.97 rate=4.47Mbps size=419
+11:20:48 elapsed 0.58 h
+11:20:58 CELL 23/120: fix_6.0 orig seed=201
+11:21:39   fix_6.0       orig   s201 ep0: mit=0.00 loss=0.24 lossRX=0.26 rate=1.87Mbps size=807
+11:22:20   fix_6.0       orig   s201 ep1: mit=0.00 loss=0.47 lossRX=0.97 rate=4.47Mbps size=419
+11:22:24 elapsed 0.61 h
+11:22:34 CELL 24/120: fix_3.0 orig seed=201
+11:23:20   fix_3.0       orig   s201 ep0: mit=0.00 loss=0.98 lossRX=0.58 rate=1.87Mbps size=807
+11:24:01   fix_3.0       orig   s201 ep1: mit=1.00 loss=0.62 lossRX=0.69 rate=4.47Mbps size=419
+11:24:04 elapsed 0.64 h
+11:24:14 CELL 25/120: fix_5.0 orig seed=202
+11:25:00   fix_5.0       orig   s202 ep0: mit=1.00 loss=0.95 lossRX=0.40 rate=5.72Mbps size=675
+11:25:45   fix_5.0       orig   s202 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=7.62Mbps size=684
+11:25:49 elapsed 0.67 h
+11:25:59 CELL 26/120: fix_3.5 orig seed=202
+11:26:43   fix_3.5       orig   s202 ep0: mit=1.00 loss=0.90 lossRX=0.39 rate=5.72Mbps size=675
+11:27:28   fix_3.5       orig   s202 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=7.62Mbps size=684
+11:27:32 elapsed 0.69 h
+11:27:42 CELL 27/120: ad_2.0_0.3 orig seed=202
+11:28:24   ad_2.0_0.3    orig   s202 ep0: mit=0.69 loss=0.28 lossRX=0.23 rate=5.72Mbps size=675
+11:29:07   ad_2.0_0.3    orig   s202 ep1: mit=0.00 loss=0.00 lossRX=0.99 rate=7.62Mbps size=684
+11:29:11 elapsed 0.72 h
+11:29:21 CELL 28/120: fix_2.5 orig seed=202
+11:30:06   fix_2.5       orig   s202 ep0: mit=1.00 loss=0.88 lossRX=0.58 rate=5.72Mbps size=675
+11:30:51   fix_2.5       orig   s202 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=7.62Mbps size=684
+11:30:55 elapsed 0.75 h
+11:31:05 CELL 29/120: ad_2.0_0.4 orig seed=202
+11:31:48   ad_2.0_0.4    orig   s202 ep0: mit=0.43 loss=0.60 lossRX=0.55 rate=5.72Mbps size=675
+11:32:29   ad_2.0_0.4    orig   s202 ep1: mit=0.00 loss=0.00 lossRX=1.00 rate=7.62Mbps size=684
+11:32:32 elapsed 0.78 h
+11:32:42 CELL 30/120: fix_6.0 orig seed=202
+11:33:28   fix_6.0       orig   s202 ep0: mit=0.00 loss=0.96 lossRX=0.97 rate=5.72Mbps size=675
+11:34:09   fix_6.0       orig   s202 ep1: mit=1.00 loss=0.44 lossRX=0.77 rate=7.62Mbps size=684
+11:34:13 elapsed 0.81 h
+11:34:23 CELL 31/120: fix_3.0 orig seed=202
+11:35:09   fix_3.0       orig   s202 ep0: mit=1.00 loss=0.90 lossRX=0.59 rate=5.72Mbps size=675
+11:35:56   fix_3.0       orig   s202 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=7.62Mbps size=684
+11:36:00 elapsed 0.84 h
+11:36:10 CELL 32/120: fix_4.0 orig seed=202
+11:36:55   fix_4.0       orig   s202 ep0: mit=1.00 loss=0.84 lossRX=0.41 rate=5.72Mbps size=675
+11:37:41   fix_4.0       orig   s202 ep1: mit=1.00 loss=1.00 lossRX=1.00 rate=7.62Mbps size=684
+11:37:44 elapsed 0.86 h
+11:37:54 CELL 33/120: ad_3.0_0.4 orig seed=202
+11:38:37   ad_3.0_0.4    orig   s202 ep0: mit=0.33 loss=0.71 lossRX=0.63 rate=5.72Mbps size=675
+11:39:20   ad_3.0_0.4    orig   s202 ep1: mit=0.00 loss=0.00 lossRX=1.00 rate=7.62Mbps size=684
+11:39:24 elapsed 0.89 h
+11:39:34 CELL 34/120: fix_8.0 orig seed=202
+11:40:17   fix_8.0       orig   s202 ep0: mit=0.00 loss=0.97 lossRX=0.98 rate=5.72Mbps size=675
+11:41:01   fix_8.0       orig   s202 ep1: mit=0.00 loss=0.00 lossRX=1.00 rate=7.62Mbps size=684
+11:41:05 elapsed 0.92 h
+11:41:15 CELL 35/120: ad_3.0_0.3 orig seed=202
+11:41:57   ad_3.0_0.3    orig   s202 ep0: mit=0.71 loss=0.42 lossRX=0.33 rate=5.72Mbps size=675
+11:42:40   ad_3.0_0.3    orig   s202 ep1: mit=0.00 loss=0.05 lossRX=1.00 rate=7.62Mbps size=684
+11:42:43 elapsed 0.95 h
+11:42:53 CELL 36/120: fix_7.0 orig seed=202
+11:43:37   fix_7.0       orig   s202 ep0: mit=0.00 loss=0.96 lossRX=0.98 rate=5.72Mbps size=675
+11:44:19   fix_7.0       orig   s202 ep1: mit=1.00 loss=0.00 lossRX=0.97 rate=7.62Mbps size=684
+11:44:22 elapsed 0.97 h
+11:44:32 CELL 37/120: ad_2.0_0.3 orig seed=203
+11:45:18   ad_2.0_0.3    orig   s203 ep0: mit=1.00 loss=1.00 lossRX=0.40 rate=10.00Mbps size=1135
+11:45:54   ad_2.0_0.3    orig   s203 ep1: mit=0.58 loss=0.64 lossRX=0.69 rate=6.93Mbps size=1146
+11:45:58 elapsed 1.00 h
+11:46:08 CELL 38/120: ad_2.0_0.4 orig seed=203
+11:46:50   ad_2.0_0.4    orig   s203 ep0: mit=0.71 loss=0.79 lossRX=0.65 rate=10.00Mbps size=1135
+11:47:36   ad_2.0_0.4    orig   s203 ep1: mit=0.00 loss=0.73 lossRX=0.90 rate=6.93Mbps size=1146
+11:47:39 elapsed 1.03 h
+11:47:49 CELL 39/120: fix_6.0 orig seed=203
+11:48:34   fix_6.0       orig   s203 ep0: mit=1.00 loss=0.97 lossRX=0.41 rate=10.00Mbps size=1135
+11:49:10   fix_6.0       orig   s203 ep1: mit=1.00 loss=0.47 lossRX=0.64 rate=6.93Mbps size=1146
+11:49:13 elapsed 1.06 h
+11:49:23 CELL 40/120: ad_3.0_0.4 orig seed=203
+11:50:07   ad_3.0_0.4    orig   s203 ep0: mit=0.70 loss=0.85 lossRX=0.73 rate=10.00Mbps size=1135
+11:50:48   ad_3.0_0.4    orig   s203 ep1: mit=0.00 loss=0.67 lossRX=nan rate=6.93Mbps size=1146
+11:50:52 elapsed 1.08 h
+11:51:02 CELL 41/120: fix_3.5 orig seed=203
+11:51:46   fix_3.5       orig   s203 ep0: mit=1.00 loss=0.99 lossRX=0.58 rate=10.00Mbps size=1135
+11:52:27   fix_3.5       orig   s203 ep1: mit=1.00 loss=0.92 lossRX=nan rate=6.93Mbps size=1146
+11:52:31 elapsed 1.11 h
+11:52:41 CELL 42/120: fix_5.0 orig seed=203
+11:53:25   fix_5.0       orig   s203 ep0: mit=1.00 loss=0.96 lossRX=0.51 rate=10.00Mbps size=1135
+11:54:01   fix_5.0       orig   s203 ep1: mit=1.00 loss=0.51 lossRX=nan rate=6.93Mbps size=1146
+11:54:04 elapsed 1.14 h
+11:54:14 CELL 43/120: fix_7.0 orig seed=203
+11:54:56   fix_7.0       orig   s203 ep0: mit=1.00 loss=0.37 lossRX=0.08 rate=10.00Mbps size=1135
+11:55:31   fix_7.0       orig   s203 ep1: mit=1.00 loss=0.53 lossRX=nan rate=6.93Mbps size=1146
+11:55:35 elapsed 1.16 h
+11:55:45 CELL 44/120: ad_3.0_0.3 orig seed=203
+11:56:26   ad_3.0_0.3    orig   s203 ep0: mit=1.00 loss=0.07 lossRX=0.00 rate=10.00Mbps size=1135
+11:57:02   ad_3.0_0.3    orig   s203 ep1: mit=0.58 loss=0.61 lossRX=nan rate=6.93Mbps size=1146
+11:57:06 elapsed 1.19 h
+11:57:16 CELL 45/120: fix_4.0 orig seed=203
+11:58:00   fix_4.0       orig   s203 ep0: mit=1.00 loss=0.93 lossRX=0.43 rate=10.00Mbps size=1135
+11:58:40   fix_4.0       orig   s203 ep1: mit=1.00 loss=0.95 lossRX=nan rate=6.93Mbps size=1146
+11:58:43 elapsed 1.21 h
+11:58:53 CELL 46/120: fix_8.0 orig seed=203
+11:59:38   fix_8.0       orig   s203 ep0: mit=1.00 loss=1.00 lossRX=0.44 rate=10.00Mbps size=1135
+12:00:14   fix_8.0       orig   s203 ep1: mit=0.58 loss=0.65 lossRX=nan rate=6.93Mbps size=1146
+12:00:17 elapsed 1.24 h
+12:00:27 CELL 47/120: fix_2.5 orig seed=203
+12:01:12   fix_2.5       orig   s203 ep0: mit=1.00 loss=1.00 lossRX=0.59 rate=10.00Mbps size=1135
+12:01:52   fix_2.5       orig   s203 ep1: mit=1.00 loss=0.98 lossRX=nan rate=6.93Mbps size=1146
+12:01:56 elapsed 1.27 h
+12:02:06 CELL 48/120: fix_3.0 orig seed=203
+12:02:51   fix_3.0       orig   s203 ep0: mit=1.00 loss=0.99 lossRX=0.40 rate=10.00Mbps size=1135
+12:03:31   fix_3.0       orig   s203 ep1: mit=1.00 loss=0.96 lossRX=nan rate=6.93Mbps size=1146
+12:03:34 elapsed 1.29 h
+12:03:44 CELL 49/120: ad_3.0_0.3 orig seed=204
+12:04:30   ad_3.0_0.3    orig   s204 ep0: mit=0.50 loss=0.96 lossRX=0.49 rate=3.29Mbps size=913
+12:05:06   ad_3.0_0.3    orig   s204 ep1: mit=0.70 loss=0.39 lossRX=0.41 rate=3.11Mbps size=1049
+12:05:09 elapsed 1.32 h
+12:05:19 CELL 50/120: fix_6.0 orig seed=204
+12:06:00   fix_6.0       orig   s204 ep0: mit=0.00 loss=0.59 lossRX=0.61 rate=3.29Mbps size=913
+12:06:38   fix_6.0       orig   s204 ep1: mit=1.00 loss=0.51 lossRX=0.35 rate=3.11Mbps size=1049
+12:06:41 elapsed 1.35 h
+12:06:51 CELL 51/120: fix_5.0 orig seed=204
+12:07:32   fix_5.0       orig   s204 ep0: mit=0.00 loss=0.59 lossRX=0.61 rate=3.29Mbps size=913
+12:08:13   fix_5.0       orig   s204 ep1: mit=1.00 loss=0.93 lossRX=0.51 rate=3.11Mbps size=1049
+12:08:16 elapsed 1.37 h
+12:08:26 CELL 52/120: fix_2.5 orig seed=204
+12:09:12   fix_2.5       orig   s204 ep0: mit=1.00 loss=0.94 lossRX=0.55 rate=3.29Mbps size=913
+12:09:52   fix_2.5       orig   s204 ep1: mit=1.00 loss=0.98 lossRX=0.55 rate=3.11Mbps size=1049
+12:09:56 elapsed 1.40 h
+12:10:06 CELL 53/120: fix_8.0 orig seed=204
+12:10:47   fix_8.0       orig   s204 ep0: mit=0.00 loss=0.60 lossRX=0.61 rate=3.29Mbps size=913
+12:11:26   fix_8.0       orig   s204 ep1: mit=0.00 loss=0.98 lossRX=0.81 rate=3.11Mbps size=1049
+12:11:29 elapsed 1.43 h
+12:11:39 CELL 54/120: ad_3.0_0.4 orig seed=204
+12:12:20   ad_3.0_0.4    orig   s204 ep0: mit=0.00 loss=0.60 lossRX=0.61 rate=3.29Mbps size=913
+12:12:58   ad_3.0_0.4    orig   s204 ep1: mit=0.55 loss=0.69 lossRX=0.56 rate=3.11Mbps size=1049
+12:13:02 elapsed 1.45 h
+12:13:12 CELL 55/120: ad_2.0_0.3 orig seed=204
+12:13:53   ad_2.0_0.3    orig   s204 ep0: mit=0.35 loss=0.32 lossRX=0.33 rate=3.29Mbps size=913
+12:14:30   ad_2.0_0.3    orig   s204 ep1: mit=0.70 loss=0.51 lossRX=0.32 rate=3.11Mbps size=1049
+12:14:34 elapsed 1.48 h
+12:14:44 CELL 56/120: fix_3.5 orig seed=204
+12:15:25   fix_3.5       orig   s204 ep0: mit=0.00 loss=0.60 lossRX=0.61 rate=3.29Mbps size=913
+12:16:05   fix_3.5       orig   s204 ep1: mit=1.00 loss=0.95 lossRX=0.57 rate=3.11Mbps size=1049
+12:16:09 elapsed 1.50 h
+12:16:19 CELL 57/120: fix_4.0 orig seed=204
+12:17:00   fix_4.0       orig   s204 ep0: mit=0.00 loss=0.58 lossRX=0.61 rate=3.29Mbps size=913
+12:17:40   fix_4.0       orig   s204 ep1: mit=1.00 loss=0.92 lossRX=0.50 rate=3.11Mbps size=1049
+12:17:44 elapsed 1.53 h
+12:17:54 CELL 58/120: ad_2.0_0.4 orig seed=204
+12:18:34   ad_2.0_0.4    orig   s204 ep0: mit=0.00 loss=0.61 lossRX=0.61 rate=3.29Mbps size=913
+12:19:11   ad_2.0_0.4    orig   s204 ep1: mit=0.50 loss=0.57 lossRX=0.51 rate=3.11Mbps size=1049
+12:19:15 elapsed 1.56 h
+12:19:25 CELL 59/120: fix_3.0 orig seed=204
+12:20:10   fix_3.0       orig   s204 ep0: mit=1.00 loss=0.96 lossRX=0.56 rate=3.29Mbps size=913
+12:20:51   fix_3.0       orig   s204 ep1: mit=1.00 loss=0.95 lossRX=0.55 rate=3.11Mbps size=1049
+12:20:54 elapsed 1.58 h
+12:21:04 CELL 60/120: fix_7.0 orig seed=204
+12:21:45   fix_7.0       orig   s204 ep0: mit=0.00 loss=0.59 lossRX=0.61 rate=3.29Mbps size=913
+12:22:27   fix_7.0       orig   s204 ep1: mit=0.00 loss=0.97 lossRX=0.81 rate=3.11Mbps size=1049
+12:22:30 elapsed 1.61 h
+12:22:40 CELL 61/120: ad_3.0_0.4 orig seed=205
+12:23:22   ad_3.0_0.4    orig   s205 ep0: mit=0.32 loss=0.57 lossRX=0.63 rate=5.36Mbps size=1164
+12:23:59   ad_3.0_0.4    orig   s205 ep1: mit=0.32 loss=0.66 lossRX=0.67 rate=1.02Mbps size=484
+12:24:03 elapsed 1.64 h
+12:24:13 CELL 62/120: fix_3.5 orig seed=205
+12:24:59   fix_3.5       orig   s205 ep0: mit=1.00 loss=0.91 lossRX=0.55 rate=5.36Mbps size=1164
+12:25:34   fix_3.5       orig   s205 ep1: mit=1.00 loss=1.00 lossRX=0.56 rate=1.02Mbps size=484
+12:25:38 elapsed 1.66 h
+12:25:48 CELL 63/120: fix_2.5 orig seed=205
+12:26:33   fix_2.5       orig   s205 ep0: mit=1.00 loss=0.92 lossRX=0.41 rate=5.36Mbps size=1164
+12:27:14   fix_2.5       orig   s205 ep1: mit=1.00 loss=0.98 lossRX=0.42 rate=1.02Mbps size=484
+12:27:17 elapsed 1.69 h
+12:27:27 CELL 64/120: fix_5.0 orig seed=205
+12:28:12   fix_5.0       orig   s205 ep0: mit=1.00 loss=0.90 lossRX=0.43 rate=5.36Mbps size=1164
+12:28:53   fix_5.0       orig   s205 ep1: mit=1.00 loss=0.92 lossRX=0.43 rate=1.02Mbps size=484
+12:28:56 elapsed 1.72 h
+12:29:06 CELL 65/120: ad_2.0_0.4 orig seed=205
+12:29:49   ad_2.0_0.4    orig   s205 ep0: mit=0.27 loss=0.58 lossRX=0.64 rate=5.36Mbps size=1164
+12:30:27   ad_2.0_0.4    orig   s205 ep1: mit=0.27 loss=0.65 lossRX=0.69 rate=1.02Mbps size=484
+12:30:30 elapsed 1.74 h
+12:30:40 CELL 66/120: fix_6.0 orig seed=205
+12:31:26   fix_6.0       orig   s205 ep0: mit=0.00 loss=0.99 lossRX=0.99 rate=5.36Mbps size=1164
+12:32:05   fix_6.0       orig   s205 ep1: mit=1.00 loss=0.67 lossRX=0.67 rate=1.02Mbps size=484
+12:32:08 elapsed 1.77 h
+12:32:18 CELL 67/120: fix_4.0 orig seed=205
+12:33:03   fix_4.0       orig   s205 ep0: mit=1.00 loss=0.85 lossRX=0.45 rate=5.36Mbps size=1164
+12:33:44   fix_4.0       orig   s205 ep1: mit=1.00 loss=0.87 lossRX=0.34 rate=1.02Mbps size=484
+12:33:48 elapsed 1.80 h
+12:33:58 CELL 68/120: ad_3.0_0.3 orig seed=205
+12:34:43   ad_3.0_0.3    orig   s205 ep0: mit=0.86 loss=0.98 lossRX=0.64 rate=5.36Mbps size=1164
+12:35:19   ad_3.0_0.3    orig   s205 ep1: mit=0.70 loss=0.39 lossRX=0.47 rate=1.02Mbps size=484
+12:35:22 elapsed 1.82 h
+12:35:32 CELL 69/120: ad_2.0_0.3 orig seed=205
+12:36:13   ad_2.0_0.3    orig   s205 ep0: mit=0.70 loss=0.27 lossRX=0.22 rate=5.36Mbps size=1164
+12:36:49   ad_2.0_0.3    orig   s205 ep1: mit=0.70 loss=0.36 lossRX=0.27 rate=1.02Mbps size=484
+12:36:53 elapsed 1.85 h
+12:37:03 CELL 70/120: fix_3.0 orig seed=205
+12:37:48   fix_3.0       orig   s205 ep0: mit=1.00 loss=0.87 lossRX=0.50 rate=5.36Mbps size=1164
+12:38:29   fix_3.0       orig   s205 ep1: mit=1.00 loss=0.95 lossRX=0.50 rate=1.02Mbps size=484
+12:38:32 elapsed 1.88 h
+12:38:42 CELL 71/120: fix_8.0 orig seed=205
+12:39:29   fix_8.0       orig   s205 ep0: mit=0.00 loss=0.98 lossRX=0.98 rate=5.36Mbps size=1164
+12:40:09   fix_8.0       orig   s205 ep1: mit=0.00 loss=0.99 lossRX=0.99 rate=1.02Mbps size=484
+12:40:13 elapsed 1.91 h
+12:40:23 CELL 72/120: fix_7.0 orig seed=205
+12:41:08   fix_7.0       orig   s205 ep0: mit=0.00 loss=0.98 lossRX=0.99 rate=5.36Mbps size=1164
+12:41:47   fix_7.0       orig   s205 ep1: mit=0.00 loss=0.99 lossRX=0.99 rate=1.02Mbps size=484
+12:41:51 elapsed 1.93 h
+12:42:01 CELL 73/120: ad_2.0_0.3 orig seed=206
+12:42:42   ad_2.0_0.3    orig   s206 ep0: mit=1.00 loss=0.08 lossRX=0.00 rate=10.00Mbps size=652
+12:43:17   ad_2.0_0.3    orig   s206 ep1: mit=0.87 loss=0.47 lossRX=nan rate=1.39Mbps size=415
+12:43:21 elapsed 1.96 h
+12:43:31 CELL 74/120: ad_3.0_0.4 orig seed=206
+12:44:16   ad_3.0_0.4    orig   s206 ep0: mit=0.70 loss=0.83 lossRX=0.69 rate=10.00Mbps size=652
+12:44:54   ad_3.0_0.4    orig   s206 ep1: mit=0.70 loss=0.73 lossRX=nan rate=1.39Mbps size=415
+12:44:57 elapsed 1.98 h
+12:45:07 CELL 75/120: ad_2.0_0.4 orig seed=206
+12:45:51   ad_2.0_0.4    orig   s206 ep0: mit=0.75 loss=0.71 lossRX=0.62 rate=10.00Mbps size=652
+12:46:29   ad_2.0_0.4    orig   s206 ep1: mit=0.61 loss=0.74 lossRX=0.81 rate=1.39Mbps size=415
+12:46:33 elapsed 2.01 h
+12:46:43 CELL 76/120: fix_8.0 orig seed=206
+12:47:26   fix_8.0       orig   s206 ep0: mit=1.00 loss=0.73 lossRX=0.21 rate=10.00Mbps size=652
+12:48:02   fix_8.0       orig   s206 ep1: mit=0.87 loss=0.50 lossRX=0.64 rate=1.39Mbps size=415
+12:48:05 elapsed 2.04 h
+12:48:15 CELL 77/120: fix_6.0 orig seed=206
+12:48:56   fix_6.0       orig   s206 ep0: mit=1.00 loss=0.09 lossRX=0.00 rate=10.00Mbps size=652
+12:49:32   fix_6.0       orig   s206 ep1: mit=0.87 loss=0.53 lossRX=nan rate=1.39Mbps size=415
+12:49:35 elapsed 2.06 h
+12:49:45 CELL 78/120: fix_7.0 orig seed=206
+12:50:27   fix_7.0       orig   s206 ep0: mit=1.00 loss=0.32 lossRX=0.03 rate=10.00Mbps size=652
+12:51:07   fix_7.0       orig   s206 ep1: mit=0.87 loss=0.95 lossRX=0.57 rate=1.39Mbps size=415
+12:51:10 elapsed 2.09 h
+12:51:20 CELL 79/120: ad_3.0_0.3 orig seed=206
+12:52:01   ad_3.0_0.3    orig   s206 ep0: mit=1.00 loss=0.08 lossRX=0.00 rate=10.00Mbps size=652
+12:52:37   ad_3.0_0.3    orig   s206 ep1: mit=0.87 loss=0.53 lossRX=nan rate=1.39Mbps size=415
+12:52:40 elapsed 2.11 h
+12:52:50 CELL 80/120: fix_3.5 orig seed=206
+12:53:35   fix_3.5       orig   s206 ep0: mit=1.00 loss=1.00 lossRX=0.41 rate=10.00Mbps size=652
+12:54:14   fix_3.5       orig   s206 ep1: mit=0.87 loss=0.95 lossRX=nan rate=1.39Mbps size=415
+12:54:18 elapsed 2.14 h
+12:54:28 CELL 81/120: fix_4.0 orig seed=206
+12:55:12   fix_4.0       orig   s206 ep0: mit=1.00 loss=0.97 lossRX=0.41 rate=10.00Mbps size=652
+12:55:53   fix_4.0       orig   s206 ep1: mit=0.87 loss=0.91 lossRX=nan rate=1.39Mbps size=415
+12:55:56 elapsed 2.17 h
+12:56:06 CELL 82/120: fix_5.0 orig seed=206
+12:56:50   fix_5.0       orig   s206 ep0: mit=1.00 loss=0.86 lossRX=0.34 rate=10.00Mbps size=652
+12:57:31   fix_5.0       orig   s206 ep1: mit=0.87 loss=0.97 lossRX=nan rate=1.39Mbps size=415
+12:57:34 elapsed 2.19 h
+12:57:44 CELL 83/120: fix_3.0 orig seed=206
+12:58:28   fix_3.0       orig   s206 ep0: mit=1.00 loss=0.81 lossRX=0.37 rate=10.00Mbps size=652
+12:59:08   fix_3.0       orig   s206 ep1: mit=0.87 loss=0.94 lossRX=nan rate=1.39Mbps size=415
+12:59:12 elapsed 2.22 h
+12:59:22 CELL 84/120: fix_2.5 orig seed=206
+13:00:06   fix_2.5       orig   s206 ep0: mit=1.00 loss=0.95 lossRX=0.41 rate=10.00Mbps size=652
+13:00:48   fix_2.5       orig   s206 ep1: mit=0.87 loss=0.86 lossRX=nan rate=1.39Mbps size=415
+13:00:52 elapsed 2.25 h
+13:01:02 CELL 85/120: fix_7.0 orig seed=207
+13:01:49   fix_7.0       orig   s207 ep0: mit=0.00 loss=0.97 lossRX=0.98 rate=6.50Mbps size=1045
+13:02:31   fix_7.0       orig   s207 ep1: mit=0.40 loss=0.50 lossRX=0.99 rate=6.71Mbps size=599
+13:02:34 elapsed 2.28 h
+13:02:44 CELL 86/120: ad_3.0_0.4 orig seed=207
+13:03:25   ad_3.0_0.4    orig   s207 ep0: mit=0.45 loss=0.67 lossRX=0.66 rate=6.50Mbps size=1045
+13:04:06   ad_3.0_0.4    orig   s207 ep1: mit=0.41 loss=0.50 lossRX=0.91 rate=6.71Mbps size=599
+13:04:10 elapsed 2.30 h
+13:04:20 CELL 87/120: fix_5.0 orig seed=207
+13:05:04   fix_5.0       orig   s207 ep0: mit=1.00 loss=0.94 lossRX=0.41 rate=6.50Mbps size=1045
+13:05:45   fix_5.0       orig   s207 ep1: mit=1.00 loss=0.99 lossRX=0.73 rate=6.71Mbps size=599
+13:05:48 elapsed 2.33 h
+13:05:58 CELL 88/120: fix_3.0 orig seed=207
+13:06:44   fix_3.0       orig   s207 ep0: mit=1.00 loss=0.95 lossRX=0.48 rate=6.50Mbps size=1045
+13:07:24   fix_3.0       orig   s207 ep1: mit=1.00 loss=0.95 lossRX=0.72 rate=6.71Mbps size=599
+13:07:28 elapsed 2.36 h
+13:07:38 CELL 89/120: fix_8.0 orig seed=207
+13:08:22   fix_8.0       orig   s207 ep0: mit=0.00 loss=0.96 lossRX=0.97 rate=6.50Mbps size=1045
+13:09:03   fix_8.0       orig   s207 ep1: mit=0.41 loss=0.49 lossRX=0.99 rate=6.71Mbps size=599
+13:09:07 elapsed 2.39 h
+13:09:17 CELL 90/120: fix_6.0 orig seed=207
+13:10:01   fix_6.0       orig   s207 ep0: mit=1.00 loss=0.91 lossRX=0.47 rate=6.50Mbps size=1045
+13:10:37   fix_6.0       orig   s207 ep1: mit=1.00 loss=0.58 lossRX=0.61 rate=6.71Mbps size=599
+13:10:40 elapsed 2.41 h
+13:10:50 CELL 91/120: fix_2.5 orig seed=207
+13:11:36   fix_2.5       orig   s207 ep0: mit=1.00 loss=0.96 lossRX=0.47 rate=6.50Mbps size=1045
+13:12:16   fix_2.5       orig   s207 ep1: mit=1.00 loss=1.00 lossRX=0.69 rate=6.71Mbps size=599
+13:12:20 elapsed 2.44 h
+13:12:30 CELL 92/120: fix_3.5 orig seed=207
+13:13:15   fix_3.5       orig   s207 ep0: mit=1.00 loss=0.90 lossRX=0.48 rate=6.50Mbps size=1045
+13:13:56   fix_3.5       orig   s207 ep1: mit=1.00 loss=0.97 lossRX=0.70 rate=6.71Mbps size=599
+13:13:59 elapsed 2.47 h
+13:14:09 CELL 93/120: fix_4.0 orig seed=207
+13:14:55   fix_4.0       orig   s207 ep0: mit=1.00 loss=0.95 lossRX=0.46 rate=6.50Mbps size=1045
+13:15:34   fix_4.0       orig   s207 ep1: mit=1.00 loss=0.86 lossRX=0.69 rate=6.71Mbps size=599
+13:15:38 elapsed 2.50 h
+13:15:48 CELL 94/120: ad_2.0_0.4 orig seed=207
+13:16:28   ad_2.0_0.4    orig   s207 ep0: mit=0.35 loss=0.68 lossRX=0.69 rate=6.50Mbps size=1045
+13:17:09   ad_2.0_0.4    orig   s207 ep1: mit=0.43 loss=0.50 lossRX=0.92 rate=6.71Mbps size=599
+13:17:12 elapsed 2.52 h
+13:17:22 CELL 95/120: ad_3.0_0.3 orig seed=207
+13:18:04   ad_3.0_0.3    orig   s207 ep0: mit=0.70 loss=0.43 lossRX=0.33 rate=6.50Mbps size=1045
+13:18:41   ad_3.0_0.3    orig   s207 ep1: mit=0.47 loss=0.50 lossRX=0.82 rate=6.71Mbps size=599
+13:18:45 elapsed 2.55 h
+13:18:55 CELL 96/120: ad_2.0_0.3 orig seed=207
+13:19:36   ad_2.0_0.3    orig   s207 ep0: mit=0.70 loss=0.43 lossRX=0.33 rate=6.50Mbps size=1045
+13:20:17   ad_2.0_0.3    orig   s207 ep1: mit=0.41 loss=0.49 lossRX=0.85 rate=6.71Mbps size=599
+13:20:20 elapsed 2.57 h
+13:20:30 CELL 97/120: ad_3.0_0.3 orig seed=208
+13:21:13   ad_3.0_0.3    orig   s208 ep0: mit=0.57 loss=0.65 lossRX=0.44 rate=4.29Mbps size=1194
+13:21:51   ad_3.0_0.3    orig   s208 ep1: mit=0.69 loss=0.43 lossRX=0.65 rate=3.63Mbps size=1216
+13:21:54 elapsed 2.60 h
+13:22:04 CELL 98/120: fix_3.5 orig seed=208
+13:22:50   fix_3.5       orig   s208 ep0: mit=1.00 loss=0.89 lossRX=0.54 rate=4.29Mbps size=1194
+13:23:35   fix_3.5       orig   s208 ep1: mit=1.00 loss=0.99 lossRX=0.65 rate=3.63Mbps size=1216
+13:23:38 elapsed 2.63 h
+13:23:48 CELL 99/120: fix_3.0 orig seed=208
+13:24:34   fix_3.0       orig   s208 ep0: mit=1.00 loss=0.89 lossRX=0.57 rate=4.29Mbps size=1194
+13:25:19   fix_3.0       orig   s208 ep1: mit=1.00 loss=0.99 lossRX=0.68 rate=3.63Mbps size=1216
+13:25:22 elapsed 2.66 h
+13:25:32 CELL 100/120: ad_2.0_0.4 orig seed=208
+13:26:13   ad_2.0_0.4    orig   s208 ep0: mit=0.27 loss=0.51 lossRX=0.54 rate=4.29Mbps size=1194
+13:26:50   ad_2.0_0.4    orig   s208 ep1: mit=0.69 loss=0.34 lossRX=0.70 rate=3.63Mbps size=1216
+13:26:53 elapsed 2.68 h
+13:27:03 CELL 101/120: fix_6.0 orig seed=208
+13:27:44   fix_6.0       orig   s208 ep0: mit=0.00 loss=0.83 lossRX=0.84 rate=4.29Mbps size=1194
+13:28:20   fix_6.0       orig   s208 ep1: mit=0.69 loss=0.32 lossRX=0.81 rate=3.63Mbps size=1216
+13:28:24 elapsed 2.71 h
+13:28:34 CELL 102/120: fix_8.0 orig seed=208
+13:29:15   fix_8.0       orig   s208 ep0: mit=0.00 loss=0.83 lossRX=0.84 rate=4.29Mbps size=1194
+13:29:52   fix_8.0       orig   s208 ep1: mit=0.69 loss=0.32 lossRX=0.80 rate=3.63Mbps size=1216
+13:29:56 elapsed 2.73 h
+13:30:06 CELL 103/120: fix_7.0 orig seed=208
+13:30:47   fix_7.0       orig   s208 ep0: mit=0.00 loss=0.83 lossRX=0.84 rate=4.29Mbps size=1194
+13:31:24   fix_7.0       orig   s208 ep1: mit=0.69 loss=0.32 lossRX=0.79 rate=3.63Mbps size=1216
+13:31:27 elapsed 2.76 h
+13:31:37 CELL 104/120: ad_3.0_0.4 orig seed=208
+13:32:18   ad_3.0_0.4    orig   s208 ep0: mit=0.25 loss=0.55 lossRX=0.57 rate=4.29Mbps size=1194
+13:32:54   ad_3.0_0.4    orig   s208 ep1: mit=0.69 loss=0.33 lossRX=0.73 rate=3.63Mbps size=1216
+13:32:58 elapsed 2.78 h
+13:33:08 CELL 105/120: fix_2.5 orig seed=208
+13:33:53   fix_2.5       orig   s208 ep0: mit=1.00 loss=0.96 lossRX=0.44 rate=4.29Mbps size=1194
+13:34:38   fix_2.5       orig   s208 ep1: mit=1.00 loss=0.98 lossRX=0.68 rate=3.63Mbps size=1216
+13:34:42 elapsed 2.81 h
+13:34:52 CELL 106/120: fix_4.0 orig seed=208
+13:35:37   fix_4.0       orig   s208 ep0: mit=1.00 loss=0.90 lossRX=0.54 rate=4.29Mbps size=1194
+13:36:22   fix_4.0       orig   s208 ep1: mit=0.68 loss=1.00 lossRX=0.73 rate=3.63Mbps size=1216
+13:36:26 elapsed 2.84 h
+13:36:36 CELL 107/120: ad_2.0_0.3 orig seed=208
+13:37:17   ad_2.0_0.3    orig   s208 ep0: mit=0.53 loss=0.39 lossRX=0.29 rate=4.29Mbps size=1194
+13:37:57   ad_2.0_0.3    orig   s208 ep1: mit=0.69 loss=0.42 lossRX=0.60 rate=3.63Mbps size=1216
+13:38:00 elapsed 2.87 h
+13:38:10 CELL 108/120: fix_5.0 orig seed=208
+13:38:51   fix_5.0       orig   s208 ep0: mit=0.00 loss=0.83 lossRX=0.85 rate=4.29Mbps size=1194
+13:39:31   fix_5.0       orig   s208 ep1: mit=0.69 loss=0.71 lossRX=0.83 rate=3.63Mbps size=1216
+13:39:35 elapsed 2.89 h
+13:39:45 CELL 109/120: ad_3.0_0.4 orig seed=209
+13:40:28   ad_3.0_0.4    orig   s209 ep0: mit=0.37 loss=0.53 lossRX=0.49 rate=5.60Mbps size=956
+13:41:13   ad_3.0_0.4    orig   s209 ep1: mit=0.00 loss=0.27 lossRX=0.86 rate=10.00Mbps size=1148
+13:41:16 elapsed 2.92 h
+13:41:26 CELL 110/120: fix_4.0 orig seed=209
+13:42:12   fix_4.0       orig   s209 ep0: mit=1.00 loss=0.96 lossRX=0.41 rate=5.60Mbps size=956
+13:42:57   fix_4.0       orig   s209 ep1: mit=1.00 loss=0.90 lossRX=0.69 rate=10.00Mbps size=1148
+13:43:00 elapsed 2.95 h
+13:43:10 CELL 111/120: fix_8.0 orig seed=209
+13:43:56   fix_8.0       orig   s209 ep0: mit=0.00 loss=0.98 lossRX=0.99 rate=5.60Mbps size=956
+13:44:37   fix_8.0       orig   s209 ep1: mit=1.00 loss=0.71 lossRX=0.75 rate=10.00Mbps size=1148
+13:44:40 elapsed 2.98 h
+13:44:50 CELL 112/120: fix_7.0 orig seed=209
+13:45:35   fix_7.0       orig   s209 ep0: mit=0.00 loss=0.99 lossRX=1.00 rate=5.60Mbps size=956
+13:46:15   fix_7.0       orig   s209 ep1: mit=1.00 loss=0.71 lossRX=0.71 rate=10.00Mbps size=1148
+13:46:19 elapsed 3.01 h
+13:46:29 CELL 113/120: fix_3.0 orig seed=209
+13:47:14   fix_3.0       orig   s209 ep0: mit=1.00 loss=1.00 lossRX=0.46 rate=5.60Mbps size=956
+13:47:59   fix_3.0       orig   s209 ep1: mit=1.00 loss=0.97 lossRX=0.70 rate=10.00Mbps size=1148
+13:48:03 elapsed 3.04 h
+13:48:13 CELL 114/120: fix_6.0 orig seed=209
+13:48:57   fix_6.0       orig   s209 ep0: mit=0.00 loss=0.98 lossRX=0.99 rate=5.60Mbps size=956
+13:49:37   fix_6.0       orig   s209 ep1: mit=1.00 loss=0.36 lossRX=0.77 rate=10.00Mbps size=1148
+13:49:41 elapsed 3.06 h
+13:49:51 CELL 115/120: ad_2.0_0.4 orig seed=209
+13:50:35   ad_2.0_0.4    orig   s209 ep0: mit=0.40 loss=0.49 lossRX=0.46 rate=5.60Mbps size=956
+13:51:17   ad_2.0_0.4    orig   s209 ep1: mit=0.11 loss=0.30 lossRX=nan rate=10.00Mbps size=1148
+13:51:21 elapsed 3.09 h
+13:51:31 CELL 116/120: fix_5.0 orig seed=209
+13:52:16   fix_5.0       orig   s209 ep0: mit=1.00 loss=0.84 lossRX=0.43 rate=5.60Mbps size=956
+13:53:01   fix_5.0       orig   s209 ep1: mit=1.00 loss=0.97 lossRX=0.69 rate=10.00Mbps size=1148
+13:53:05 elapsed 3.12 h
+13:53:15 CELL 117/120: fix_3.5 orig seed=209
+13:54:00   fix_3.5       orig   s209 ep0: mit=1.00 loss=0.83 lossRX=0.42 rate=5.60Mbps size=956
+13:54:45   fix_3.5       orig   s209 ep1: mit=1.00 loss=0.98 lossRX=0.70 rate=10.00Mbps size=1148
+13:54:49 elapsed 3.15 h
+13:54:59 CELL 118/120: fix_2.5 orig seed=209
+13:55:44   fix_2.5       orig   s209 ep0: mit=1.00 loss=0.90 lossRX=0.60 rate=5.60Mbps size=956
+13:56:29   fix_2.5       orig   s209 ep1: mit=1.00 loss=0.97 lossRX=0.70 rate=10.00Mbps size=1148
+13:56:33 elapsed 3.18 h
+13:56:43 CELL 119/120: ad_3.0_0.3 orig seed=209
+13:57:24   ad_3.0_0.3    orig   s209 ep0: mit=0.68 loss=0.28 lossRX=0.22 rate=5.60Mbps size=956
+13:58:03   ad_3.0_0.3    orig   s209 ep1: mit=0.85 loss=0.52 lossRX=0.55 rate=10.00Mbps size=1148
+13:58:07 elapsed 3.20 h
+13:58:17 CELL 120/120: ad_2.0_0.3 orig seed=209
+13:59:01   ad_2.0_0.3    orig   s209 ep0: mit=0.85 loss=0.86 lossRX=0.39 rate=5.60Mbps size=956
+13:59:38   ad_2.0_0.3    orig   s209 ep1: mit=1.00 loss=0.26 lossRX=0.50 rate=10.00Mbps size=1148
+13:59:42 elapsed 3.23 h
+            ben_loss  ben_loss_rx  mitigation
+method                                       
+ad_2.0_0.3     0.434        0.413       0.655
+ad_2.0_0.4     0.526        0.663       0.332
+ad_3.0_0.3     0.491        0.430       0.655
+ad_3.0_0.4     0.546        0.683       0.332
+fix_2.5        0.947        0.585       0.944
+fix_3.0        0.927        0.565       0.944
+fix_3.5        0.909        0.579       0.894
+fix_4.0        0.867        0.533       0.878
+fix_5.0        0.815        0.589       0.729
+fix_6.0        0.631        0.634       0.578
+fix_7.0        0.670        0.711       0.398
+fix_8.0        0.696        0.759       0.328
+selected fix: fix_4.0
+selected ad: ad_3.0_0.3  (NO candidate reached 80% mitigation)

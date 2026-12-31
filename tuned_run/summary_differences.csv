@@ -1,0 +1,31 @@
+contrast,setting,metric,n,diff,ci95
+fix_4.0 minus 5 Mbps,orig,ben_loss,10,0.128,0.092
+fix_4.0 minus 5 Mbps,orig,ben_loss_rx,10,0.057,0.098
+fix_4.0 minus 5 Mbps,orig,mitigation,10,0.057,0.087
+learners minus fix_4.0,orig,ben_loss,10,-0.36,0.163
+learners minus fix_4.0,orig,ben_loss_rx,10,-0.222,0.197
+learners minus fix_4.0,orig,mitigation,10,0.416,0.155
+ad_3.0_0.3 minus 5 Mbps,orig,ben_loss,10,-0.126,0.194
+ad_3.0_0.3 minus 5 Mbps,orig,ben_loss_rx,10,-0.046,0.171
+ad_3.0_0.3 minus 5 Mbps,orig,mitigation,10,0.029,0.133
+learners minus ad_3.0_0.3,orig,ben_loss,10,-0.107,0.208
+learners minus ad_3.0_0.3,orig,ben_loss_rx,10,-0.119,0.247
+learners minus ad_3.0_0.3,orig,mitigation,10,0.444,0.139
+drift check: new 5 Mbps minus old,orig,ben_loss,10,0.008,0.024
+drift check: new 5 Mbps minus old,orig,ben_loss_rx,10,0.022,0.026
+drift check: new 5 Mbps minus old,orig,mitigation,10,-0.022,0.05
+fix_4.0 minus 5 Mbps,rm1464,ben_loss,10,0.116,0.1
+fix_4.0 minus 5 Mbps,rm1464,ben_loss_rx,10,0.08,0.088
+fix_4.0 minus 5 Mbps,rm1464,mitigation,10,0.028,0.055
+learners minus fix_4.0,rm1464,ben_loss,10,-0.191,0.093
+learners minus fix_4.0,rm1464,ben_loss_rx,10,0.086,0.114
+learners minus fix_4.0,rm1464,mitigation,10,-0.347,0.154
+ad_3.0_0.3 minus 5 Mbps,rm1464,ben_loss,10,-0.101,0.19
+ad_3.0_0.3 minus 5 Mbps,rm1464,ben_loss_rx,10,-0.02,0.156
+ad_3.0_0.3 minus 5 Mbps,rm1464,mitigation,10,0.024,0.113
+learners minus ad_3.0_0.3,rm1464,ben_loss,10,0.026,0.206
+learners minus ad_3.0_0.3,rm1464,ben_loss_rx,10,0.186,0.242
+learners minus ad_3.0_0.3,rm1464,mitigation,10,-0.343,0.138
+drift check: new 5 Mbps minus old,rm1464,ben_loss,10,0.005,0.039
+drift check: new 5 Mbps minus old,rm1464,ben_loss_rx,10,0.039,0.07
+drift check: new 5 Mbps minus old,rm1464,mitigation,10,0.007,0.017
